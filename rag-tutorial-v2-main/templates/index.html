@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Enterprise System - Document Analysis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-left h1 {
+            font-size: 32px;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .header-left p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card h2::before {
+            content: '';
+            width: 4px;
+            height: 20px;
+            background: #667eea;
+            border-radius: 2px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #333;
+        }
+
+        .btn-secondary:hover {
+            background: #e0e0e0;
+        }
+
+        .btn-danger {
+            background: #ef4444;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #dc2626;
+        }
+
+        .result-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border-left: 4px solid #667eea;
+            display: none;
+        }
+
+        .result-box.show {
+            display: block;
+        }
+
+        .result-box h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 14px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .result-text {
+            color: #555;
+            line-height: 1.6;
+            font-size: 14px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .sources {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .sources h4 {
+            color: #667eea;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .source-item {
+            background: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            margin-bottom: 6px;
+            font-size: 12px;
+            color: #666;
+            border-left: 3px solid #667eea;
+        }
+
+        .confidence {
+            margin-top: 10px;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .confidence-bar {
+            width: 100%;
+            height: 6px;
+            background: #e0e0e0;
+            border-radius: 3px;
+            overflow: hidden;
+            margin-top: 5px;
+        }
+
+        .confidence-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #10b981 0%, #667eea 100%);
+            border-radius: 3px;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f0f0f0;
+            border-top-color: #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .error {
+            background: #fee;
+            color: #c33;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #c33;
+            margin-top: 15px;
+            display: none;
+        }
+
+        .error.show {
+            display: block;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-item {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .tab {
+            padding: 12px 20px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            color: #999;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+            margin-bottom: -2px;
+        }
+
+        .tab.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .document-list {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .doc-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            font-size: 13px;
+        }
+
+        .doc-name {
+            color: #333;
+            font-weight: 500;
+        }
+
+        .doc-size {
+            color: #999;
+            font-size: 12px;
+        }
+
+        .audit-log {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .log-entry {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 13px;
+        }
+
+        .log-entry:last-child {
+            border-bottom: none;
+        }
+
+        .log-time {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 12px;
+        }
+
+        .log-query {
+            color: #333;
+            margin-top: 5px;
+        }
+
+        .log-meta {
+            color: #999;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .success {
+            background: #efe;
+            color: #3c3;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #3c3;
+            margin-top: 15px;
+            display: none;
+        }
+
+        .success.show {
+            display: block;
+        }
+
+        @media (max-width: 1024px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            font-size: 12px;
+        }
+
+        .info-text {
+            font-size: 12px;
+            color: #999;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="header-left">
+                <h1>🚀 RAG Enterprise System</h1>
+                <p>AI-Powered Document Analysis Platform</p>
+            </div>
+            <div id="statusBadge" class="status-badge">✓ System Ready</div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-grid">
+            <!-- Query Panel -->
+            <div class="card">
+                <h2>Ask Questions</h2>
+                
+                <div class="form-group">
+                    <label for="question">Your Question</label>
+                    <textarea id="question" placeholder="Ask anything about your documents... e.g., What were the revenue numbers?"></textarea>
+                    <div class="info-text">💡 Be specific for better results</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="userId">Your Name/ID</label>
+                    <input type="text" id="userId" placeholder="e.g., John Analyst" value="Web User">
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option value="General">General</option>
+                        <option value="Audit">Audit</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Tax">Tax</option>
+                        <option value="Compliance">Compliance</option>
+                        <option value="Legal">Legal</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn-primary" onclick="submitQuery()">Send Query</button>
+                    <button class="btn-secondary" onclick="clearForm()">Clear</button>
+                </div>
+
+                <div id="loading" class="loading">
+                    <div class="spinner"></div>
+                    <p>Analyzing documents...</p>
+                </div>
+
+                <div id="error" class="error"></div>
+                <div id="success" class="success"></div>
+
+                <div id="resultBox" class="result-box">
+                    <h3>📋 Response</h3>
+                    <div id="resultText" class="result-text"></div>
+                    <div id="resultSources" class="sources"></div>
+                    <div id="resultConfidence" class="confidence"></div>
+                </div>
+            </div>
+
+            <!-- System Panel -->
+            <div class="card">
+                <h2>System Control</h2>
+
+                <div class="tabs">
+                    <button class="tab active" onclick="switchTab('documents')">Documents</button>
+                    <button class="tab" onclick="switchTab('actions')">Actions</button>
+                    <button class="tab" onclick="switchTab('info')">Info</button>
+                </div>
+
+                <!-- Documents Tab -->
+                <div id="documentsTab" class="tab-content active">
+                    <div id="docStats" class="stats"></div>
+                    <div id="documentList" class="document-list"></div>
+                    <button class="btn-secondary" style="width: 100%; margin-top: 15px;" onclick="refreshDocuments()">🔄 Refresh</button>
+                </div>
+
+                <!-- Actions Tab -->
+                <div id="actionsTab" class="tab-content">
+                    <div class="form-group">
+                        <label>📤 Upload PDF Files</label>
+                        <input type="file" id="fileUpload" accept=".pdf" multiple style="width: 100%; padding: 10px; border: 2px dashed #667eea; border-radius: 8px; cursor: pointer;">
+                        <button class="btn-primary" style="width: 100%; margin-top: 10px; margin-bottom: 10px;" onclick="uploadFiles()">Upload & Add to Database</button>
+                        <div id="uploadedFiles" style="margin-top: 10px; max-height: 150px; overflow-y: auto;"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Database Management</label>
+                        <button class="btn-primary" style="width: 100%; margin-bottom: 10px;" onclick="populateDatabase()">Update Database</button>
+                        <button class="btn-danger" style="width: 100%; margin-bottom: 10px;" onclick="resetDatabase()">🔄 Reset & Reload</button>
+                        <div class="info-text">Update: Re-learn documents. Reset: Clear all data & PDFs.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Logs Management</label>
+                        <button class="btn-secondary" style="width: 100%; margin-bottom: 10px;" onclick="refreshLogs()">🔄 Refresh Logs</button>
+                        <button class="btn-danger" style="width: 100%;" onclick="clearLogs()">Clear Audit Logs</button>
+                    </div>
+                </div>
+
+                <!-- Info Tab -->
+                <div id="infoTab" class="tab-content">
+                    <div id="systemInfo" style="font-size: 13px; line-height: 1.8; color: #666;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Audit Logs Panel -->
+        <div class="card">
+            <h2>Query History & Audit Trail</h2>
+            
+            <div id="auditLog" class="audit-log"></div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px;">
+                <button class="btn-secondary" onclick="refreshLogs()">🔄 Refresh History</button>
+                <button class="btn-secondary" onclick="exportAuditLogs('excel')">📥 Export Logs (Excel)</button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>RAG Enterprise System v1.0 | Built for secure, auditable document analysis</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            refreshDocuments();
+            refreshLogs();
+            loadSystemInfo();
+        });
+
+        // Tab switching
+        function switchTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+
+            // Show selected tab
+            document.getElementById(tabName + 'Tab').classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Submit query
+        async function submitQuery() {
+            const question = document.getElementById('question').value.trim();
+            const userId = document.getElementById('userId').value.trim();
+            const department = document.getElementById('department').value;
+
+            if (!question) {
+                showError('Please enter a question');
+                return;
+            }
+
+            showLoading(true);
+            clearMessages();
+
+            try {
+                const response = await fetch('/api/query', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        question: question,
+                        user_id: userId,
+                        department: department
+                    })
+                });
+
+                const data = await response.json();
+
+                if (response.ok && data.response) {
+                    displayResult(data);
+                    showSuccess('✓ Query completed successfully');
+                } else {
+                    showError(data.error || 'Failed to process query');
+                }
+            } catch (error) {
+                showError('Error: ' + error.message);
+            } finally {
+                showLoading(false);
+                refreshLogs();
+            }
+        }
+
+        // Display result
+        function displayResult(data) {
+            // Check for database initialization messages
+            if (data.status === 'database_not_initialized' || data.status === 'no_database_no_documents') {
+                document.getElementById('resultText').innerHTML = `
+                    <div style="background: #fff3cd; padding: 15px; border-radius: 8px; border-left: 4px solid #ffc107; color: #856404;">
+                        <strong>⚠️ Database Not Initialized</strong><br><br>
+                        ${data.response}<br><br>
+                        <button class="btn-primary" style="margin-top: 10px; padding: 8px 16px; font-size: 13px;" onclick="switchTab('actions')">
+                            Go to System Control
+                        </button>
+                    </div>
+                `;
+            } else {
+                document.getElementById('resultText').textContent = data.response;
+            }
+
+            if (data.sources && data.sources.length > 0) {
+                let sourcesHtml = '<h4>📚 Sources</h4>';
+                data.sources.forEach(source => {
+                    sourcesHtml += `<div class="source-item">${source}</div>`;
+                });
+                document.getElementById('resultSources').innerHTML = sourcesHtml;
+            } else {
+                document.getElementById('resultSources').innerHTML = '';
+            }
+
+            if (data.confidence !== undefined && data.confidence > 0) {
+                const confidence = Math.round(data.confidence * 100);
+                document.getElementById('resultConfidence').innerHTML = `
+                    <div>Confidence: ${confidence}%</div>
+                    <div class="confidence-bar">
+                        <div class="confidence-fill" style="width: ${confidence}%"></div>
+                    </div>
+                `;
+            } else {
+                document.getElementById('resultConfidence').innerHTML = '';
+            }
+
+            document.getElementById('resultBox').classList.add('show');
+        }
+
+        // Upload PDF files
+        async function uploadFiles() {
+            const fileInput = document.getElementById('fileUpload');
+            const files = fileInput.files;
+            
+            if (files.length === 0) {
+                showError('Please select at least one PDF file');
+                            // Check total file size (500MB limit for safety margin)
+                            let totalSize = 0;
+                            let maxTotalSize = 450 * 1024 * 1024; // 450MB safe limit
+            
+                            for (let file of files) {
+                                totalSize += file.size;
+                                if (file.size > 100 * 1024 * 1024) {
+                                    showError(`File "${file.name}" is ${(file.size / (1024 * 1024)).toFixed(1)}MB. Maximum is 100MB per file.`);
+                                    return;
+                                }
+                            }
+            
+                            if (totalSize > maxTotalSize) {
+                                const sizeMB = (totalSize / (1024 * 1024)).toFixed(1);
+                                const maxMB = (maxTotalSize / (1024 * 1024)).toFixed(0);
+                                showError(`Total file size (${sizeMB}MB) exceeds maximum (${maxMB}MB). Upload files in smaller batches.`);
+                                return;
+                            }
+            
+                return;
+            }
+            
+            showLoading(true);
+            try {
+                const formData = new FormData();
+                for (let file of files) {
+                    if (file.type !== 'application/pdf') {
+                        showError(`${file.name} is not a PDF file`);
+                        showLoading(false);
+                        return;
+                    }
+                    formData.append('files', file);
+                }
+                
+                const response = await fetch('/api/upload-files', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                if (response.ok) {
+                    const sizeText = data.total_size_mb ? ` (${data.total_size_mb.toFixed(1)}MB)` : '';
+                    showSuccess(`✓ ${data.uploaded_count} file(s) uploaded successfully!${sizeText}`);
+                    fileInput.value = '';
+                    document.getElementById('uploadedFiles').innerHTML = '';
+                    
+                    // Wait for filesystem sync, then refresh with verification
+                    setTimeout(() => {
+                        refreshDocumentsForced();
+                    }, 500);
+                } else {
+                    let errorMsg = data.error || 'Failed to upload files';
+                    if (data.details && data.details.length > 0) {
+                        errorMsg += '\n\nDetails:\n' + data.details.join('\n');
+                    }
+                    showError(errorMsg);
+                }
+            } catch (error) {
+                if (error.message.includes('413')) {
+                    showError('Files too large: The total file size exceeds the server limit. Please upload smaller files or fewer files at once.');
+                } else {
+                    showError('Upload error: ' + error.message);
+                }
+            } finally {
+                showLoading(false);
+            }
+        }
+        
+        // Show selected files
+        document.getElementById('fileUpload')?.addEventListener('change', function() {
+            let html = '<strong style="font-size: 12px; color: #666;">Selected files:</strong><br>';
+                        let totalSize = 0;
+            for (let file of this.files) {
+                const sizeMB = (file.size / (1024 * 1024)).toFixed(1);
+                totalSize += file.size;
+                const sizeStyle = file.size > 100 * 1024 * 1024 ? 'color: #c33;' : '';
+                html += `<div style="font-size: 12px; color: #333; padding: 4px; background: #f0f0f0; border-radius: 4px; margin-top: 4px;">✓ ${file.name} <span style="${sizeStyle}font-size: 11px; color: #666;">(${sizeMB}MB)</span></div>`;
+                        const totalMB = (totalSize / (1024 * 1024)).toFixed(1);
+                        html += `<div style="font-size: 11px; color: #666; margin-top: 8px; padding-top: 8px; border-top: 1px solid #ddd;">Total: ${totalMB}MB</div>`;
+            }
+            document.getElementById('uploadedFiles').innerHTML = html;
+        });
+
+        // Forced refresh after upload with verification
+        async function refreshDocumentsForced() {
+            try {
+                const response = await fetch('/api/refresh-documents', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                const data = await response.json();
+                
+                if (response.ok) {
+                    // Display stats
+                    let statsHtml = `
+                        <div class="stat-item">
+                            <div class="stat-value">${data.count}</div>
+                            <div class="stat-label">Documents</div>
+                        </div>
+                    `;
+                    document.getElementById('docStats').innerHTML = statsHtml;
+                    
+                    // Display documents
+                    let docHtml = data.documents.map(doc => `
+                        <div class="doc-item">
+                            <div>
+                                <div class="doc-name">📄 ${doc.name}</div>
+                                <div class="doc-size">${doc.size}</div>
+                            </div>
+                        </div>
+                    `).join('');
+                    
+                    document.getElementById('documentList').innerHTML = docHtml || '<p style="text-align: center; color: #999;">No documents found</p>';
+                    console.log(`✓ Documents refreshed: ${data.count} files found at ${data.data_path}`);
+                } else {
+                    console.error('Refresh failed:', data.error);
+                    // Fallback to regular refresh
+                    refreshDocuments();
+                }
+            } catch (error) {
+                console.error('Error refreshing documents:', error);
+                refreshDocuments();
+            }
+        }
+
+        // Populate database
+        async function populateDatabase() {
+            if (!confirm('Update the database? This will process all PDFs in the data folder.')) return;
+
+            showLoading(true);
+            try {
+                const response = await fetch('/api/populate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ reset: false })
+                });
+
+                const data = await response.json();
+                if (response.ok) {
+                    showSuccess(`✓ Database updated!\nDocuments loaded: ${data.stats.documents_loaded}\nChunks added: ${data.stats.chunks_added}`);
+                    refreshDocuments();
+                } else {
+                    showError(data.error || 'Failed to populate database');
+                }
+            } catch (error) {
+                showError('Error: ' + error.message);
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // Reset database
+        async function resetDatabase() {
+            if (!confirm('Reset the system? This will delete the database and all PDF files from the data folder.')) return;
+
+            showLoading(true);
+            try {
+                const response = await fetch('/api/reset-all', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+
+                const data = await response.json();
+                if (response.ok) {
+                    showSuccess(`✓ System reset complete!\nDatabase and data folder cleared.`);
+                    refreshDocuments();
+                } else {
+                    showError(data.error || 'Failed to reset system');
+                }
+            } catch (error) {
+                showError('Error: ' + error.message);
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // Refresh documents
+        async function refreshDocuments() {
+            try {
+                const response = await fetch('/api/documents');
+                const data = await response.json();
+
+                // Display stats
+                let statsHtml = `
+                    <div class="stat-item">
+                        <div class="stat-value">${data.count}</div>
+                        <div class="stat-label">Documents</div>
+                    </div>
+                `;
+                document.getElementById('docStats').innerHTML = statsHtml;
+
+                // Display documents
+                let docHtml = data.documents.map(doc => `
+                    <div class="doc-item">
+                        <div>
+                            <div class="doc-name">📄 ${doc.name}</div>
+                            <div class="doc-size">${doc.size}</div>
+                        </div>
+                    </div>
+                `).join('');
+
+                document.getElementById('documentList').innerHTML = docHtml || '<p style="text-align: center; color: #999;">No documents found</p>';
+            } catch (error) {
+                console.error('Error loading documents:', error);
+            }
+        }
+
+        // Refresh logs
+        async function refreshLogs() {
+            try {
+                const response = await fetch('/api/audit-logs');
+                const data = await response.json();
+
+                let logHtml = data.logs.map(log => `
+                    <div class="log-entry">
+                        <div class="log-time">⏰ ${new Date(log.timestamp).toLocaleString()}</div>
+                        <div class="log-query">${log.query}</div>
+                        <div class="log-meta">👤 ${log.user_id} | 🏢 ${log.department} | Status: ${log.status}</div>
+                    </div>
+                `).join('');
+
+                document.getElementById('auditLog').innerHTML = logHtml || '<p style="text-align: center; color: #999;">No query history</p>';
+            } catch (error) {
+                console.error('Error loading logs:', error);
+            }
+        }
+
+        // Clear logs
+        async function clearLogs() {
+            if (!confirm('Clear all audit logs?')) return;
+
+            try {
+                const response = await fetch('/api/clear-logs', { method: 'POST' });
+                if (response.ok) {
+                    showSuccess('✓ Audit logs cleared');
+                    refreshLogs();
+                } else {
+                    showError('Failed to clear logs');
+                }
+            } catch (error) {
+                showError('Error: ' + error.message);
+            }
+        }
+
+        // Load system info
+        async function loadSystemInfo() {
+            try {
+                const response = await fetch('/api/system-status');
+                const data = await response.json();
+
+                let dbStatus = '❌ Not Initialized';
+                let dbMessage = '';
+                
+                if (data.database) {
+                    if (data.database.initialized) {
+                        dbStatus = '✅ Initialized';
+                    } else if (data.database.pdf_files_available > 0) {
+                        dbStatus = '⚠️ Needs Initialization';
+                        dbMessage = `<div style="margin-top: 5px; font-size: 12px; color: #ff6b6b;">${data.database.pdf_files_available} PDF(s) ready</div>`;
+                    } else {
+                        dbStatus = '⚠️ No Documents';
+                        dbMessage = '<div style="margin-top: 5px; font-size: 12px; color: #ff6b6b;">Upload PDFs to get started</div>';
+                    }
+                }
+
+                let infoHtml = `
+                    <strong>System Status:</strong> ${data.status}<br>
+                    <strong>Environment:</strong> ${data.environment}<br>
+                    <strong>Timestamp:</strong> ${new Date(data.timestamp).toLocaleString()}<br>
+                    <br>
+                    <strong>Database Status:</strong> ${dbStatus}${dbMessage}<br>
+                    <br>
+                    <strong>Configuration:</strong><br>
+                    LLM Model: ${data.config.llm_model}<br>
+                    Embedding Model: ${data.config.embedding_model}<br>
+                    Audit: ${data.config.audit_enabled ? 'Enabled' : 'Disabled'}
+                `;
+
+                document.getElementById('systemInfo').innerHTML = infoHtml;
+            } catch (error) {
+                console.error('Error loading system info:', error);
+            }
+        }
+
+        // Helper functions
+        function showLoading(show) {
+            document.getElementById('loading').style.display = show ? 'block' : 'none';
+        }
+
+        function showError(message) {
+            const el = document.getElementById('error');
+            el.textContent = message;
+            el.classList.add('show');
+        }
+
+        function showSuccess(message) {
+            const el = document.getElementById('success');
+            el.textContent = message;
+            el.classList.add('show');
+            setTimeout(() => el.classList.remove('show'), 3000);
+        }
+
+        function clearMessages() {
+            document.getElementById('error').classList.remove('show');
+            document.getElementById('success').classList.remove('show');
+        }
+
+        function clearForm() {
+            document.getElementById('question').value = '';
+            document.getElementById('resultBox').classList.remove('show');
+        }
+
+        // Export audit logs to Excel
+        async function exportAuditLogs(format) {
+            try {
+                showLoading(true);
+                const response = await fetch('/api/export-audit-logs', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ format: 'excel' })
+                });
+
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'audit_logs.xlsx';
+                    document.body.appendChild(a);
+                    a.click();
+                    window.URL.revokeObjectURL(url);
+                    document.body.removeChild(a);
+                    showSuccess('Audit logs exported to Excel');
+                } else {
+                    showError('Export failed');
+                }
+            } catch (error) {
+                showError('Export error: ' + error.message);
+            } finally {
+                showLoading(false);
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+
+================================================================================
+PAGE 0 — RAW OCR (psm 4)
+================================================================================
+Form No. MGT-7 : Oe. Form language
+
+Annual Return (other than OPCs and Small @ English © Hindi
+
+Companies)
+
+[Pursuant to sub-section (1) of section 92 of the
+Companies Act, 2013 and sub-rule (1) of rule 11 of
+
+the Companies (Management and Administration) Rules,
+2014]
+
+All fields marked in * are mandatory
+
+Refer instruction kit for filing the form
+
+| REGISTRATION AND OTHER DETAILS
+
+i *Corporate Identity Number (CIN) Ee OODR ee ISPLe Ug a43
+
+ii (a) *Financial year for which the annual return is being filed (From date) (DD/MM/YYYY) 01/04/2024
+(b) *Financial year for which the annual return is being filed (To date) (DD/MM/YYYY) 31/03/2025
+
+(c) *Type of Annual filing @ Original C Revised
+
+(d) SRN of MGT-7 filed earlier for the same financial years f
+
+As on filing date As onthe financial year end date
+Name of the company BILLIONBRAINS GARAGE VENTURES LIMITED Mie GARAGE VENTURES PRIVATE
+
+Registered office address Vaishnavi Tech Park, South Tower, 3rd Vaishnavi Tech Park, South Tower, 3rd
+Floor,,Survey No.16/1 and 17/2, Ambalipura Floor,,Survey No.16/1 and 17/2, Ambalipura
+Village, Varthur Hobli,,Bellandur, Bangalore Village, Varthur Hobli,,Bellandur,Bangalore
+South, Bangalore, Karnataka, India,560103 South, Bangalore, Karnataka,India,560103
+
+Latitude details 77.67097 77.67097
+Longitude details 12.9184 12.9184
+
+(a) “phionagraph of the Repistered office of the stat a | . BGV-ROPhotos-2025. pdf
+showing external building and name prominently visible
+(b) *Permanent Account Number (PAN) of the company
+(c) *e-mail ID of the company ; ;
+*****secretarial@groww.in
+(d) *Telephone number with STD code OR ** FERRO
+
+Page 1 of 21
+
+
+--- TSV BLOCK STRUCTURE (28 lines) ---
+  Blk1/Ln1: Form(x=160,w=120) | No.(x=300,w=78) | MGT-7(x=398,w=159) | :(x=1303,w=5) | toe(x=1339,w=110) | Form(x=1928,w=100) | language(x=2046,w=178)
+  Blk2/Ln1: Annual(x=150,w=122) | Return(x=286,w=114) | (other(x=413,w=106) | than(x=529,w=78) | OPCs(x=620,w=85) | and(x=718,w=61) | Small(x=792,w=92) | @(x=1936,w=36) | English(x=1986,w=113) | ©(x=2143,w=37) | Hindi(x=2195,w=83)
+  Blk3/Ln1: the(x=150,w=54) | Companies)(x=152,w=201) | [Pursuant(x=153,w=161) | Companies(x=217,w=186) | to(x=324,w=35) | sub-section(x=371,w=191) | (Management(x=416,w=238) | (1)(x=576,w=41) | of(x=632,w=34) | and(x=664,w=59) | section(x=676,w=116) | Administration)(x=737,w=263) | 92(x=807,w=38) | of(x=858,w=34) | the(x=902,w=54) | Rules,(x=1015,w=96)
+  Blk3/Ln2: Companies(x=152,w=185) | 2014](x=152,w=91) | Act,(x=347,w=64) | 2013(x=425,w=79) | and(x=519,w=58) | sub-rule(x=591,w=136) | (1)(x=742,w=40) | of(x=797,w=34) | rule(x=843,w=61) | 11(x=919,w=35) | of(x=969,w=34)
+  Blk4/Ln1: All(x=153,w=46) | fields(x=204,w=93) | marked(x=308,w=129) | in(x=447,w=29) | *(x=491,w=15) | are(x=517,w=53) | mandatory(x=581,w=186)
+  Blk5/Ln1: Refer(x=162,w=88) | instruction(x=259,w=179) | kit(x=450,w=42) | for(x=497,w=53) | filing(x=554,w=87) | the(x=654,w=52) | form(x=713,w=83)
+  Blk6/Ln1: |(x=98,w=5) | REGISTRATION(x=118,w=253) | AND(x=383,w=77) | OTHER(x=472,w=117) | DETAILS(x=602,w=137)
+  Blk7/Ln1: i(x=119,w=4) | *Corporate(x=140,w=186) | Identity(x=340,w=129) | Number(x=482,w=135) | (CIN)(x=630,w=80) | Ee(x=1770,w=63) | OODR(x=1848,w=71) | ee(x=1942,w=39) | ISPLe(x=1997,w=88) | Ug(x=2107,w=44) | a43(x=2162,w=53)
+  Blk8/Ln1: ii(x=125,w=13) | (a)(x=162,w=40) | *Financial(x=217,w=164) | year(x=394,w=73) | for(x=477,w=47) | which(x=538,w=94) | the(x=646,w=54) | annual(x=713,w=112) | return(x=839,w=102) | is(x=957,w=21) | being(x=991,w=90) | filed(x=1092,w=71) | (From(x=1178,w=97) | date)(x=1288,w=86) | (DD/MM/YYYY)(x=1389,w=255) | 01/04/2024(x=1768,w=199)
+  Blk9/Ln1: (b)(x=167,w=41) | *Financial(x=222,w=166) | year(x=401,w=71) | for(x=482,w=49) | which(x=543,w=96) | the(x=652,w=55) | annual(x=720,w=111) | return(x=846,w=102) | is(x=962,w=23) | being(x=998,w=90) | filed(x=1097,w=73) | (To(x=1185,w=51) | date)(x=1247,w=87) | (DD/MM/YYYY)(x=1348,w=255) | 31/03/2025(x=1770,w=197)
+  Blk10/Ln1: (c)(x=170,w=38) | *Type(x=222,w=98) | of(x=334,w=32) | Annual(x=376,w=116) | filing(x=504,w=83) | @(x=1749,w=36) | Original(x=1804,w=128) | C(x=2133,w=36) | Revised(x=2185,w=123)
+  Blk11/Ln1: (d)(x=172,w=41) | SRN(x=226,w=64) | of(x=305,w=34) | MGT-7(x=350,w=110) | filed(x=482,w=71) | earlier(x=568,w=106) | for(x=684,w=49) | the(x=743,w=55) | same(x=811,w=88) | financial(x=910,w=140) | years(x=1064,w=88) | f(x=1795,w=68)
+  Blk12/Ln1: As(x=708,w=41) | on(x=760,w=41) | filing(x=812,w=87) | date(x=910,w=76) | As(x=1564,w=41) | onthe(x=1616,w=110) | financial(x=1736,w=147) | year(x=1893,w=78) | end(x=1981,w=62) | date(x=2056,w=77)
+  Blk12/Ln2: Name(x=160,w=96) | of(x=270,w=34) | the(x=312,w=54) | company(x=379,w=154) | BILLIONBRAINS(x=704,w=257) | GARAGE(x=973,w=140) | VENTURES(x=1124,w=179) | LIMITED(x=1316,w=136) | Mie(x=1561,w=256) | GARAGE(x=1829,w=140) | VENTURES(x=1981,w=179) | PRIVATE(x=2173,w=138)
+  Blk13/Ln1: Registered(x=160,w=176) | office(x=349,w=93) | address(x=453,w=131) | Vaishnavi(x=701,w=159) | Tech(x=873,w=76) | Park,(x=966,w=81) | South(x=1058,w=95) | Tower,(x=1166,w=115) | 3rd(x=1295,w=52) | Vaishnavi(x=1558,w=158) | Tech(x=1729,w=78) | Park,(x=1822,w=81) | South(x=1915,w=95) | Tower,(x=2023,w=115) | 3rd(x=2151,w=52)
+  Blk13/Ln2: Floor,,Survey(x=704,w=220) | No.16/1(x=937,w=132) | and(x=1084,w=57) | 17/2,(x=1158,w=84) | Ambalipura(x=1254,w=194) | Floor,,Survey(x=1561,w=219) | No.16/1(x=1794,w=133) | and(x=1940,w=58) | 17/2,(x=2014,w=85) | Ambalipura(x=2111,w=194)
+  Blk13/Ln3: Village,(x=701,w=122) | Varthur(x=834,w=130) | Hobli,,Bellandur,(x=979,w=275) | Bangalore(x=1272,w=154) | Village,(x=1558,w=121) | Varthur(x=1691,w=130) | Hobli,,Bellandur,Bangalore(x=1834,w=449)
+  Blk13/Ln4: South,(x=703,w=37) | Bangalore,(x=747,w=283) | Karnataka,(x=1037,w=84) | India,560103(x=1128,w=265) | South,(x=1559,w=106) | Bangalore,(x=1676,w=172) | Karnataka,India,560103(x=1863,w=386)
+  Blk14/Ln1: Latitude(x=160,w=135) | details(x=308,w=110) | 77.67097(x=703,w=155) | 77.67097(x=1559,w=156)
+  Blk14/Ln2: Longitude(x=160,w=164) | details(x=337,w=110) | 12.9184(x=705,w=133) | 12.9184(x=1561,w=133)
+  Blk15/Ln1: (a)(x=162,w=39) | *Photograph(x=217,w=213) | of(x=445,w=34) | the(x=487,w=54) | registered(x=556,w=167) | office(x=737,w=91) | of(x=841,w=34) | the(x=883,w=56) | Company(x=952,w=157)
+  Blk16/Ln1: BGV-ROPhotos-2025.pdf(x=1713,w=415)
+  Blk16/Ln2: showing(x=236,w=138) | external(x=386,w=135) | building(x=536,w=132) | and(x=681,w=59) | name(x=755,w=91) | prominently(x=861,w=204) | visible(x=1077,w=103) | ores(x=1890,w=72) | p(x=2073,w=18)
+  Blk17/Ln1: (b)(x=162,w=42) | *Permanent(x=219,w=206) | Account(x=435,w=138) | Number(x=586,w=136) | (PAN)(x=735,w=93) | of(x=841,w=34) | the(x=883,w=54) | company(x=951,w=153) | AAT##*(x=1708,w=126) | **Qp(x=1849,w=73)
+  Blk18/Ln1: (c)(x=162,w=37) | *e-mail(x=214,w=122) | ID(x=350,w=31) | of(x=394,w=34) | the(x=436,w=55) | company(x=504,w=154) | ;(x=1954,w=3) | ;(x=2156,w=4)
+  Blk18/Ln2: *****secretarial@groww.in(x=1711,w=471)
+  Blk19/Ln1: (d)(x=162,w=42) | *Telephone(x=219,w=194) | number(x=428,w=130) | with(x=571,w=70) | STD(x=656,w=61) | code(x=730,w=78) | OR(x=1709,w=39) | **(x=1756,w=30) | FERRO(x=1795,w=142)
+  Blk21/Ln1: Page(x=2180,w=77) | 1(x=2272,w=16) | of(x=2301,w=34) | 21(x=2345,w=37)
+
+================================================================================
+PAGE 1 — RAW OCR (psm 4)
+================================================================================
+(e) Website
+
+iv *Date of Incorporation (DD/MM/YYYY) 09/01/2018
+
+v_ (a) *Class of Company (as on the financial year end date)
+(Private company/Public Company/One Person Company)
+
+Private company
+
+(b) *Category of the Company (as on the financial year end date)
+(Company limited by shares/Company limited by guarantee/Unlimited company)
+
+Company limited by shares
+
+(c) *Sub-category of the Company (as on the financial year end date) Indian Non-Government company
+(indian Non-Government company/Union Government Company/State Government Company/
+Guarantee and association company/Subsidiary of Foreign Company)
+
+vi *Whether company is having share capital (as on the financial year end date) @ Yes CNo
+
+vii (a) Whether shares listed on recognized Stock Exchange(s) C Yes €No
+
+(b) Details of stock exchanges where shares are listed
+
+S.No. Stock Exchange Name Code |
+
+viii Number of Registrar and Transfer Agent
+
+CIN of the Registrar and Name of the Registrar and Registered office address of | SEBI registration number
+Transfer Agent Transfer Agent the Registrar and Transfer of Registrar and Transfer
+Agents Agent
+ix * (a) Whether Annual General Meeting (AGM) held @ Yes (No
+(b) If yes, date of AGM (DD/MM/YYYY) 02/09/2025
+(c) Due date of AGM (DD/MM/YYYY) 30/09/2025
+(d) Whether any extension for AGM granted C Yes @No
+
+(e) If yes, provide the Service Request Number (SRN) of the GNL-1 application form
+filed for extension
+
+(f) Extended due date of AGM after grant of extension (DD/MM/YYYY)
+
+Page 2 of 21
+
+
+--- TSV BLOCK STRUCTURE (30 lines) ---
+  Blk2/Ln1: (e)(x=162,w=41) | Website(x=216,w=135)
+  Blk3/Ln1: iv(x=97,w=25) | *Date(x=135,w=95) | of(x=243,w=35) | Incorporation(x=289,w=227) | (DD/MM/YYYY)(x=531,w=255)
+  Blk4/Ln1: v_(x=94,w=19) | (a)(x=144,w=41) | *Class(x=198,w=102) | of(x=312,w=33) | Company(x=355,w=158) | (as(x=526,w=46) | on(x=583,w=41) | the(x=636,w=53) | financial(x=702,w=138) | year(x=854,w=72) | end(x=937,w=61) | date)(x=1012,w=86)
+  Blk4/Ln2: (Private(x=205,w=116) | company/Public(x=333,w=243) | Company/One(x=585,w=218) | Person(x=813,w=101) | Company)(x=925,w=152)
+  Blk5/Ln1: (b)(x=144,w=42) | *Category(x=199,w=170) | of(x=381,w=33) | the(x=424,w=53) | Company(x=490,w=158) | (as(x=661,w=46) | on(x=718,w=41) | the(x=771,w=53) | financial(x=837,w=138) | year(x=988,w=74) | end(x=1074,w=59) | date)(x=1147,w=86)
+  Blk6/Ln1: Guarantee(x=210,w=159) | and(x=381,w=56) | association(x=447,w=168) | company/Subsidiary(x=625,w=308) | of(x=943,w=34) | Foreign(x=982,w=112) | Company)(x=1105,w=152)
+  Blk7/Ln1: (Company(x=226,w=154) | limited(x=390,w=104) | by(x=504,w=33) | shares/Company(x=546,w=257) | limited(x=813,w=104) | by(x=925,w=35) | guarantee/Unlimited(x=970,w=320) | company)(x=1300,w=148)
+  Blk8/Ln1: (indian(x=216,w=104) | Non-Government(x=331,w=262) | company/Union(x=603,w=242) | Government(x=855,w=188) | Company/State(x=1053,w=234) | Government(x=1299,w=186) | Company/(x=1497,w=158)
+  Blk13/Ln1: 09/01/2018(x=1711,w=199)
+  Blk15/Ln1: Private(x=1711,w=115) | company(x=1839,w=153)
+  Blk18/Ln1: Company(x=1707,w=158) | limited(x=1878,w=113) | by(x=2007,w=36) | shares(x=2055,w=107)
+  Blk22/Ln1: (c)(x=144,w=38) | *Sub-category(x=196,w=239) | of(x=447,w=35) | the(x=492,w=53) | Company(x=558,w=158) | (as(x=729,w=44) | on(x=784,w=41) | the(x=838,w=53) | financial(x=904,w=139) | year(x=1054,w=74) | end(x=1140,w=59) | date)(x=1213,w=86) | Indian(x=1708,w=101)
+  Blk23/Ln1: Non-Government(x=1824,w=294) | company(x=2130,w=153)
+  Blk27/Ln1: S.No.(x=130,w=100) | Stock(x=532,w=94) | Exchange(x=637,w=160) | Name(x=810,w=99)
+  Blk28/Ln1: vi(x=99,w=27) | *Whether(x=141,w=167) | company(x=319,w=154) | is(x=486,w=23) | having(x=522,w=108) | share(x=642,w=89) | capital(x=744,w=108) | (as(x=867,w=45) | on(x=924,w=41) | the(x=978,w=53) | financial(x=1044,w=137) | year(x=1194,w=74) | end(x=1279,w=59) | date)(x=1353,w=86) | @(x=1688,w=34) | Yes(x=1735,w=55) | CNo(x=2009,w=93)
+  Blk28/Ln2: vii(x=99,w=36) | (a)(x=159,w=41) | Whether(x=213,w=149) | shares(x=373,w=107) | listed(x=493,w=86) | on(x=594,w=39) | recognized(x=648,w=179) | Stock(x=841,w=89) | Exchange(s)(x=943,w=197) | C(x=1688,w=34) | Yes(x=1735,w=55) | €No(x=2009,w=93)
+  Blk28/Ln3: (b)(x=168,w=42) | Details(x=223,w=113) | of(x=348,w=33) | stock(x=391,w=88) | exchanges(x=490,w=175) | where(x=676,w=104) | shares(x=793,w=107) | are(x=912,w=51) | listed(x=978,w=86)
+  Blk28/Ln4: Code(x=1644,w=84) | |(x=2275,w=2)
+  Blk34/Ln1: viii(x=94,w=46) | Number(x=153,w=137) | of(x=301,w=34) | Registrar(x=346,w=148) | and(x=505,w=59) | Transfer(x=579,w=138) | Agent(x=729,w=99)
+  Blk47/Ln1: filed(x=235,w=70) | for(x=319,w=47) | extension(x=378,w=161)
+  Blk49/Ln1: (e)(x=162,w=41) | If(x=218,w=21) | yes,(x=246,w=65) | provide(x=325,w=124) | the(x=462,w=53) | Service(x=528,w=117) | Request(x=660,w=135) | Number(x=808,w=136) | (SRN)(x=957,w=89) | of(x=1059,w=33) | the(x=1102,w=53) | GNL-1(x=1168,w=103) | application(x=1282,w=185) | form(x=1480,w=77)
+  Blk50/Ln1: (f)(x=162,w=33) | Extended(x=208,w=154) | due(x=376,w=61) | date(x=450,w=72) | of(x=535,w=35) | AGM(x=580,w=80) | after(x=675,w=80) | grant(x=766,w=89) | of(x=867,w=33) | extension(x=910,w=161) | (DD/MM/YYYY)(x=1086,w=257)
+  Blk57/Ln1: CIN(x=130,w=59) | of(x=201,w=35) | the(x=244,w=58) | Registrar(x=315,w=153) | and(x=478,w=62) | Name(x=709,w=98) | of(x=819,w=35) | the(x=862,w=58) | Registrar(x=933,w=153) | and(x=1096,w=62) | Registered(x=1275,w=180) | office(x=1468,w=95) | address(x=1575,w=131) | of(x=1719,w=35) | |(x=1777,w=19) | SEBI(x=1812,w=71) | registration(x=1897,w=199) | number(x=2109,w=134)
+  Blk57/Ln2: Transfer(x=129,w=146) | Agent(x=284,w=102) | Transfer(x=706,w=145) | Agent(x=860,w=102) | the(x=1272,w=57) | Registrar(x=1342,w=154) | and(x=1506,w=62) | Transfer(x=1579,w=145) | of(x=1812,w=35) | Registrar(x=1858,w=154) | and(x=2022,w=62) | Transfer(x=2095,w=145)
+  Blk57/Ln3: Agents(x=1272,w=119) | Agent(x=1810,w=103)
+  Blk57/Ln4: ix(x=102,w=26) | *(x=139,w=16) | (a)(x=169,w=41) | Whether(x=223,w=149) | Annual(x=384,w=114) | General(x=511,w=130) | Meeting(x=657,w=138) | (AGM)(x=808,w=107) | held(x=928,w=68) | @(x=1688,w=34) | Yes(x=1735,w=55) | (No(x=2009,w=94)
+  Blk57/Ln5: (b)(x=162,w=42) | If(x=219,w=20) | yes,(x=248,w=63) | date(x=325,w=73) | of(x=411,w=35) | AGM(x=454,w=82) | (DD/MM/YYYY)(x=552,w=257) | 02/09/2025(x=1707,w=197)
+  Blk57/Ln6: (c)(x=162,w=38) | Due(x=214,w=62) | date(x=289,w=74) | of(x=376,w=34) | AGM(x=420,w=81) | (DD/MM/YYYY)(x=517,w=256) | 30/09/2025(x=1707,w=197)
+  Blk57/Ln7: (d)(x=168,w=42) | Whether(x=222,w=149) | any(x=382,w=59) | extension(x=453,w=161) | for(x=627,w=47) | AGM(x=685,w=82) | granted(x=781,w=128) | C(x=1688,w=34) | Yes(x=1735,w=55) | @No(x=2009,w=94)
+  Blk65/Ln1: Page(x=2178,w=77) | 2(x=2269,w=17) | of(x=2298,w=35) | 21(x=2344,w=38)
+
+================================================================================
+PAGE 5 — RAW OCR (psm 4)
+================================================================================
+(d) Break-up of paid-up share capital
+
+Particulars Number of shares Total Nominal] Total Paid-up | Total
+Amount amount premium
+
+Physical DEMAT Total
+
+(i) Equity shares
+
+At the beginning of the year 3888890 16844140 20733030.00 207330300 207330300
+Increase during the year 147503860.00 1659915860.0| 1807419720.0} 18074197200.) 18074197200.) 3551281500.0
+0 00 00 0
+i Public Issues 0 0 0.00 fe) fe)
+ii Rights issue 0 54635100 54635100.00 546351000 546351000 3551281500
+iii Bonus issue 54444460 235817960 | 290262420.00| 2902624200 2902624200
+iv Private Placement/ Preferential 0 0 0.00 0 0
+allotment
+v ESOPs 0 0 0.00 0 0
+vi Sweat equity shares allotted 0 0 0.00 0 )
+vii Conversion of Preference share 0 fe) 0.00 fe) fe)
+viii Conversion of Debentures 0 0 0.00 ) )
+ix GDRs/ADRs 0 0 0.00 0 0
+x Others, specify
+Sub-Division 93059400 1369462800 029822000 14625222000) 14625222000
+Decrease during the year 0.00 0.00 0.00 14625222000.) 14625222000. 0
+00 00
+i Buy-back of shares 0 0 0.00 0 0
+ii Shares forfeited 0 fe) 0.00 fe) 0
+iii Reduction of share capital 0 0 0.00 0 0
+iv Others, specify
+we 0 0 0.00 14625222000) 14625222000
+Sub-Division
+At the end of the year 151392750.00 1676760000.0| 1828152750.0} 3656305500.0) 3656305500.0
+
+fe) fe) 0 0
+
+(ii) Preference shares
+
+At the beginning of the year 44189983 0 44189983.00| 441899830 | 441899830
+
+Increase during the year 0.00 29591868.00| 29591868.00| 295918680.00| 295918680.00 0
+
+Page 6 of 21
+
+
+--- TSV BLOCK STRUCTURE (34 lines) ---
+  Blk3/Ln1: (d)(x=138,w=45) | Break-up(x=196,w=154) | of(x=363,w=35) | paid-up(x=409,w=128) | share(x=550,w=92) | capital(x=654,w=114)
+  Blk35/Ln1: Particulars(x=133,w=181) | Number(x=1054,w=140) | of(x=1204,w=35) | shares(x=1249,w=110) | Total(x=1642,w=88) | Nominal](x=1743,w=143) | Total(x=1921,w=88) | Paid-up(x=2022,w=129) | |(x=2163,w=15) | Total(x=2200,w=88)
+  Blk35/Ln2: Amount(x=1643,w=139) | amount(x=1923,w=134) | premium(x=2203,w=154)
+  Blk35/Ln3: Physical(x=849,w=135) | DEMAT(x=1132,w=127) | Total(x=1429,w=88)
+  Blk35/Ln4: (i)(x=132,w=32) | Equity(x=178,w=107) | shares(x=297,w=108)
+  Blk35/Ln5: At(x=130,w=40) | the(x=180,w=56) | beginning(x=249,w=168) | of(x=427,w=35) | the(x=471,w=57) | year(x=539,w=76) | 3888890(x=855,w=144) | 16844140(x=1126,w=163) | 20733030.00(x=1377,w=218) | 207330300(x=1672,w=185) | 207330300(x=1951,w=185)
+  Blk35/Ln6: Increase(x=133,w=142) | during(x=286,w=110) | the(x=406,w=56) | year(x=473,w=76) | 147503860.00(x=810,w=237) | 1659915860.0|(x=1089,w=237) | 1807419720.0}(x=1368,w=237) | 18074197200.)(x=1647,w=236) | 18074197200.)(x=1926,w=236) | 3551281500.0(x=2202,w=240)
+  Blk35/Ln7: 0(x=1197,w=18) | 0(x=1476,w=18) | 00(x=1744,w=40) | 00(x=2023,w=40) | 0(x=2313,w=18)
+  Blk35/Ln8: i(x=133,w=5) | Public(x=153,w=98) | Issues(x=264,w=98) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | fe)(x=1751,w=26) | fe)(x=2034,w=18)
+  Blk35/Ln9: ii(x=133,w=14) | Rights(x=162,w=99) | issue(x=274,w=80) | 0(x=918,w=18) | 54635100(x=1123,w=166) | 54635100.00(x=1375,w=220) | 546351000(x=1671,w=186) | 546351000(x=1950,w=186) | 3551281500(x=2218,w=208)
+  Blk35/Ln10: iii(x=133,w=25) | Bonus(x=171,w=101) | issue(x=285,w=80) | 54444460(x=844,w=166) | 235817960(x=1114,w=185) | |(x=1322,w=23) | 290262420.00|(x=1366,w=239) | 2902624200(x=1662,w=206) | 2902624200(x=1941,w=206)
+  Blk35/Ln11: iv(x=142,w=26) | Private(x=180,w=114) | Placement/(x=309,w=194) | Preferential(x=514,w=194) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | 0(x=1755,w=18) | 0(x=2034,w=18)
+  Blk35/Ln12: allotment(x=132,w=164)
+  Blk35/Ln13: v(x=130,w=19) | ESOPs(x=162,w=101) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | 0(x=1755,w=18) | 0(x=2034,w=18)
+  Blk35/Ln14: vi(x=130,w=26) | Sweat(x=169,w=103) | equity(x=282,w=105) | shares(x=399,w=107) | allotted(x=517,w=128) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | 0(x=1755,w=18) | )(x=2034,w=18)
+  Blk35/Ln15: vii(x=130,w=37) | Conversion(x=178,w=187) | of(x=378,w=35) | Preference(x=424,w=181) | share(x=618,w=89) | 0(x=918,w=18) | fe)(x=1193,w=26) | 0.00(x=1449,w=72) | fe)(x=1751,w=26) | fe)(x=2034,w=18)
+  Blk35/Ln16: viii(x=130,w=46) | Conversion(x=189,w=186) | of(x=388,w=34) | Debentures(x=433,w=194) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | )(x=1755,w=18) | )(x=2034,w=18)
+  Blk35/Ln17: ix(x=133,w=25) | GDRs/ADRs(x=169,w=193) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | 0(x=1755,w=18) | 0(x=2034,w=18)
+  Blk35/Ln18: x(x=132,w=17) | Others,(x=159,w=122) | specify(x=294,w=116)
+  Blk35/Ln19: Sub-Division(x=199,w=206) | 93059400(x=844,w=166) | 1369462800(x=1105,w=205) | 029822000(x=1368,w=237) | 14625222000)(x=1653,w=225) | 14625222000(x=1932,w=225)
+  Blk35/Ln20: Decrease(x=133,w=155) | during(x=300,w=110) | the(x=420,w=56) | year(x=488,w=75) | 0.00(x=891,w=72) | 0.00(x=1170,w=72) | 0.00(x=1449,w=72) | 14625222000.)(x=1647,w=236) | 14625222000.(x=1926,w=236) | 0(x=2313,w=18)
+  Blk35/Ln21: 00(x=1744,w=40) | 00(x=2023,w=40)
+  Blk35/Ln22: i(x=133,w=5) | Buy-back(x=153,w=150) | of(x=315,w=35) | shares(x=358,w=109) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | 0(x=1755,w=18) | 0(x=2034,w=18)
+  Blk35/Ln23: ii(x=133,w=14) | Shares(x=160,w=110) | forfeited(x=282,w=144) | 0(x=918,w=18) | )(x=1197,w=18) | 0.00(x=1449,w=72) | fe)(x=1751,w=26) | 0(x=2034,w=18)
+  Blk35/Ln24: iii(x=133,w=25) | Reduction(x=171,w=167) | of(x=351,w=35) | share(x=396,w=89) | capital(x=498,w=108) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | 0(x=1755,w=18) | 0(x=2034,w=18)
+  Blk35/Ln25: iv(x=172,w=26) | Others,(x=208,w=122) | specify(x=343,w=116)
+  Blk35/Ln26: we(x=274,w=61) | 0(x=918,w=18) | 0(x=1197,w=18) | 0.00(x=1449,w=72) | 14625222000)(x=1653,w=225) | 14625222000(x=1932,w=225)
+  Blk35/Ln27: Sub-Division(x=172,w=206)
+  Blk35/Ln28: At(x=130,w=40) | the(x=180,w=56) | end(x=247,w=62) | of(x=324,w=35) | the(x=367,w=56) | year(x=433,w=77) | 151392750.00(x=810,w=237) | 1e7E(x=1089,w=74) | 700000(x=1177,w=149) | 12819(x=1368,w=117) | 27200(x=1498,w=107) | sees(x=1644,w=96) | eo(x=1760,w=43) | 008(x=1817,w=67) | sees(x=1923,w=101) | e008(x=2053,w=110)
+  Blk35/Ln29: a(x=99,w=2352)
+  Blk35/Ln30: (ii)(x=132,w=42) | Preference(x=189,w=185) | shares(x=385,w=110)
+  Blk35/Ln31: At(x=130,w=40) | the(x=180,w=56) | beginning(x=249,w=168) | of(x=427,w=35) | the(x=471,w=57) | year(x=538,w=77) | 44189983(x=844,w=164) | 0(x=1197,w=18) | 44189983.00|(x=1375,w=220) | 441899830(x=1671,w=186) | |(x=1887,w=22) | 441899830(x=1950,w=186)
+  Blk35/Ln32: Increase(x=133,w=142) | during(x=286,w=110) | the(x=406,w=56) | year(x=472,w=77) | 0.00(x=891,w=72) | 29591868.00|(x=1098,w=218) | 29591868.00|(x=1377,w=218) | 295918680.00|(x=1645,w=239) | 295918680.00(x=1924,w=239) | 0(x=2313,w=18)
+  Blk45/Ln1: Page(x=2178,w=77) | 6(x=2268,w=18) | of(x=2298,w=35) | 21(x=2344,w=38)
+
+================================================================================
+PAGE 10 — RAW OCR (psm 4)
+================================================================================
+5 Financial institutions fe) 0.00 ) 0.00
+
+6 Foreign institutional
+Rereesnans 0 0.00 e) 0.00
+7 Mutual funds 0 0.00 0 0.00
+8 Venture capital 0 0.00 0 0.00
+9 Body corporate
+(not mentioned above) 0 0.00 0 0.00
+10 | Others
+ee
+Total 0.00 0 0.00 0
+Total number of shareholders (promoters) 0
+B Public/Other than promoters
+Ss. Category Equity Preference
+No
+Number of shares Percentage Number of shares | Percentage
+1 Individual/Hindu
+Undivided Family
+(i) Indian 1480802475 81.00 272342 0.62
+(ii) Non-resident
+Indian (NRI) 5418900 0.30 24083 0.05
+(iii) Foreign national
+(other than NRI) 0 0.00 222200 0.50
+2 Government
+{i} Central 0 0.00 0 0.00
+Government , ,
+(ii) State Government 0 0.00 0 0.00
+(iii) Government 0 0.00 0 0.00
+companies
+3 Insurance companies 0 0.00 i) 0.00
+4 | Banks 0 0.00 0 0.00
+
+Page 11 of 21
+
+
+--- TSV BLOCK STRUCTURE (31 lines) ---
+  Blk33/Ln1: 5(x=153,w=17) | Financial(x=256,w=143) | institutions(x=414,w=188) | 0(x=919,w=19) | 0.00(x=1290,w=72) | 0(x=1702,w=19) | 0.00(x=2068,w=71)
+  Blk33/Ln2: 6(x=153,w=18) | Foreign(x=256,w=122) | institutional(x=393,w=197)
+  Blk33/Ln3: Rereesnans(x=256,w=151) | 0(x=919,w=19) | 0.00(x=1290,w=72) | e)(x=1702,w=21) | 0.00(x=2068,w=71)
+  Blk33/Ln4: 7(x=153,w=18) | Mutual(x=256,w=116) | funds(x=387,w=92) | 0(x=919,w=19) | 0.00(x=1290,w=72) | 0(x=1702,w=19) | 0.00(x=2068,w=71)
+  Blk33/Ln5: 8(x=153,w=18) | Venture(x=253,w=134) | capital(x=402,w=107) | 0(x=919,w=19) | 0.00(x=1290,w=72) | 0(x=1702,w=19) | 0.00(x=2068,w=71)
+  Blk33/Ln6: 9(x=153,w=18) | Body(x=256,w=82) | corporate(x=349,w=163)
+  Blk33/Ln7: (not(x=256,w=67) | mentioned(x=336,w=179) | above)(x=529,w=113) | 0(x=919,w=19) | 0.00(x=1290,w=72) | 0(x=1702,w=19) | 0.00(x=2068,w=71)
+  Blk33/Ln8: 10(x=156,w=36) | |(x=215,w=20) | Others(x=255,w=111)
+  Blk33/Ln9: ee(x=303,w=336)
+  Blk33/Ln10: Total(x=253,w=88) | 0.00(x=892,w=71) | 0(x=1317,w=18) | 0.00(x=1675,w=73) | 0(x=2095,w=19)
+  Blk33/Ln11: Total(x=130,w=80) | number(x=226,w=131) | of(x=369,w=33) | shareholders(x=412,w=218) | (promoters)(x=643,w=200) | 0(x=1707,w=18)
+  Blk33/Ln12: B(x=97,w=20) | Public/Other(x=139,w=221) | than(x=369,w=78) | promoters(x=460,w=179)
+  Blk33/Ln13: Ss.(x=149,w=31) | Category(x=274,w=154) | Equity(x=1072,w=107) | Preference(x=1806,w=185)
+  Blk33/Ln14: No(x=154,w=46)
+  Blk33/Ln15: Number(x=757,w=139) | of(x=907,w=35) | shares(x=952,w=109) | Percentage(x=1182,w=189) | Number(x=1533,w=140) | of(x=1683,w=35) | shares(x=1728,w=110) | |(x=1862,w=20) | Percentage(x=1905,w=189)
+  Blk33/Ln16: 1(x=156,w=15) | Individual/Hindu(x=276,w=278)
+  Blk33/Ln17: Undivided(x=276,w=167) | Family(x=457,w=107)
+  Blk33/Ln18: (i)(x=276,w=30) | Indian(x=319,w=101) | 1480802475(x=847,w=205) | 81.00(x=1290,w=93) | 272342(x=1638,w=122) | 0.62(x=2047,w=71)
+  Blk33/Ln19: (ii)(x=276,w=39) | Non-resident(x=330,w=219)
+  Blk33/Ln20: Indian(x=276,w=101) | (NRI)(x=391,w=80) | 5418900(x=876,w=146) | 0.30(x=1302,w=71) | 24083(x=1648,w=100) | 0.05(x=2047,w=70)
+  Blk33/Ln21: (iii)(x=276,w=48) | Foreign(x=339,w=122) | national(x=475,w=133)
+  Blk33/Ln22: (other(x=276,w=102) | than(x=390,w=74) | NRI)(x=478,w=68) | 0(x=939,w=18) | 0.00(x=1302,w=71) | 222200(x=1638,w=122) | 0.50(x=2047,w=71)
+  Blk33/Ln23: 2(x=154,w=17) | Government(x=274,w=212)
+  Blk33/Ln24: {i}(x=276,w=30) | Central(x=318,w=119) | 0(x=939,w=18) | 0.00(x=1302,w=71) | 0(x=1689,w=18) | 0.00(x=2047,w=71)
+  Blk33/Ln25: Government(x=274,w=212) | ,(x=1324,w=5) | ,(x=2070,w=5)
+  Blk33/Ln26: (ii)(x=276,w=39) | State(x=328,w=83) | Government(x=424,w=214) | 0(x=939,w=18) | 0.00(x=1302,w=71) | 0(x=1689,w=18) | 0.00(x=2047,w=71)
+  Blk33/Ln27: (iii)(x=276,w=48) | Government(x=337,w=214) | 0(x=939,w=18) | 0.00(x=1302,w=71) | 0(x=1689,w=18) | 0.00(x=2047,w=71)
+  Blk33/Ln28: companies(x=274,w=181)
+  Blk33/Ln29: 3(x=153,w=17) | Insurance(x=276,w=159) | companies(x=448,w=182) | 0(x=939,w=18) | 0.00(x=1302,w=71) | i)(x=1685,w=22) | 0.00(x=2047,w=71)
+  Blk33/Ln30: 4(x=153,w=18) | |(x=214,w=33) | Banks(x=276,w=96) | 0(x=939,w=18) | 0.00(x=1302,w=71) | 0(x=1689,w=18) | 0.00(x=2047,w=71)
+  Blk43/Ln1: Page(x=2178,w=77) | 11(x=2271,w=36) | of(x=2319,w=35) | 21(x=2365,w=38)
+
+================================================================================
+PAGE 15 — RAW OCR (psm 4)
+================================================================================
+1 09/05/2024 4 4 100
+
+2 28/06/2024 6 5 83.33
+3 31/07/2024 6 6 100
+4 27/08/2024 6 6 100
+5 29/10/2024 6 5 83.33
+6 29/01/2025 6 6 100
+7 20/02/2025 7 6 85.71
+
+C COMMITTEE MEETINGS
+
+Number of meetings held 0
+
+S.No Type of meeting Date of meeting Total Number of Attendance
+(DD/MM/YYYY) Members as on the
+date of meeting
+
+Number of members | % of attendance
+
+attended
+D ATTENDANCE OF DIRECTORS
+Ss. | Name Board Meetings Committee Meetings Whether
+N of the attended AGM
+fe) Director held on
+Number of | Number % of Number of Number % of
+Meetings | of attenda | Meetings of attend
+which Meetings | nce which Meetings | ance 02/09/2025
+director attended director attended
+was was entitled (Y/N/NA)
+entitled to to attend
+attend
+1 | LALIT KESHRE 7 7 100 ) fe) 0 Yes
+2 | HARSH JAIN 7 6 85 0 0 0 Yes
+3 | ISHAN BANSAL 7 7 100 fe) ) 0 Yes
+4 | NEERAJ SINGH 7 6 85 ) 0 0 Yes
+5 | ASHISH AGRAWAL 6 6 100 ie) ie) 0 No
+
+Page 16 of 21
+
+
+--- TSV BLOCK STRUCTURE (36 lines) ---
+  Blk15/Ln1: 1(x=199,w=16) | 09/05/2024(x=445,w=199) | 4(x=1062,w=18) | 100(x=2034,w=57)
+  Blk15/Ln2: 2(x=198,w=17) | 28/06/2024(x=447,w=197) | 6(x=1062,w=18) | 83.33(x=2014,w=92)
+  Blk15/Ln3: 3(x=196,w=17) | 31/07/2024(x=445,w=199) | 6(x=1062,w=18) | 100(x=2034,w=57)
+  Blk15/Ln4: 4(x=196,w=19) | 27/08/2024(x=447,w=197) | 6(x=1062,w=18) | 100(x=2034,w=57)
+  Blk15/Ln5: 5(x=196,w=17) | 29/10/2024(x=447,w=197) | 6(x=1062,w=18) | 83.33(x=2014,w=92)
+  Blk15/Ln6: 6(x=196,w=19) | 29/01/2025(x=447,w=195) | 6(x=1062,w=18) | 100(x=2034,w=57)
+  Blk15/Ln7: 7(x=196,w=19) | 20/02/2025(x=447,w=195) | 7(x=1062,w=18) | 85.71(x=2014,w=94)
+  Blk18/Ln1: C(x=96,w=20) | COMMITTEE(x=127,w=212) | MEETINGS(x=354,w=179)
+  Blk19/Ln1: Number(x=132,w=135) | of(x=279,w=33) | meetings(x=324,w=152) | held(x=490,w=67)
+  Blk25/Ln1: S.No(x=153,w=77) | Type(x=319,w=83) | of(x=414,w=35) | meeting(x=460,w=140)
+  Blk26/Ln1: Date(x=778,w=79) | of(x=868,w=35) | meeting(x=915,w=140)
+  Blk26/Ln2: (DD/MM/YYYY)(x=777,w=270)
+  Blk27/Ln1: Total(x=1138,w=88) | Number(x=1239,w=140) | of(x=1389,w=35)
+  Blk27/Ln2: Members(x=1141,w=163) | as(x=1315,w=35) | on(x=1362,w=42) | the(x=1414,w=58)
+  Blk27/Ln3: date(x=1140,w=75) | of(x=1227,w=35) | meeting(x=1273,w=140)
+  Blk28/Ln1: Attendance(x=1827,w=200)
+  Blk30/Ln1: Number(x=1548,w=140) | of(x=1698,w=35) | members(x=1744,w=160)
+  Blk30/Ln2: attended(x=1546,w=155)
+  Blk31/Ln1: %(x=1960,w=29) | of(x=2001,w=35) | attendance(x=2046,w=194)
+  Blk41/Ln1: D(x=97,w=23) | ATTENDANCE(x=129,w=234) | OF(x=376,w=44) | DIRECTORS(x=433,w=193)
+  Blk49/Ln1: Ss.(x=123,w=29) | |(x=191,w=22) | Name(x=231,w=99) | Board(x=864,w=98) | Meetings(x=976,w=158) | Committee(x=1458,w=191) | Meetings(x=1663,w=157) | Whether(x=2036,w=154)
+  Blk49/Ln2: N(x=124,w=23) | of(x=229,w=35) | the(x=273,w=56) | attended(x=2037,w=155) | AGM(x=2204,w=85)
+  Blk49/Ln3: fe)(x=119,w=24) | Director(x=231,w=138) | held(x=2038,w=71) | on(x=2122,w=43)
+  Blk49/Ln4: Number(x=714,w=138) | of(x=862,w=35) | |(x=911,w=19) | Number(x=942,w=140) | %(x=1159,w=29) | of(x=1198,w=35) | Number(x=1348,w=140) | of(x=1498,w=35) | Number(x=1620,w=140) | %(x=1833,w=29) | of(x=1873,w=35)
+  Blk49/Ln5: Meetings(x=714,w=156) | |(x=897,w=19) | of(x=940,w=35) | attenda(x=1159,w=133) | |(x=1312,w=19) | Meetings(x=1348,w=158) | of(x=1618,w=35) | attend(x=1833,w=111)
+  Blk49/Ln6: which(x=711,w=102) | Meetings(x=942,w=158) | |(x=1118,w=19) | nce(x=1161,w=56) | which(x=1345,w=103) | Meetings(x=1620,w=158) | |(x=1796,w=19) | ance(x=1833,w=80) | 02/09/2025(x=2053,w=197)
+  Blk49/Ln7: director(x=712,w=136) | attended(x=940,w=155) | director(x=1347,w=137) | attended(x=1618,w=155)
+  Blk49/Ln8: was(x=711,w=66) | was(x=1346,w=67) | entitled(x=1425,w=132) | (Y/N/NA)(x=2055,w=150)
+  Blk49/Ln9: entitled(x=712,w=131) | to(x=856,w=35) | to(x=1345,w=37) | attend(x=1393,w=112)
+  Blk49/Ln10: attend(x=712,w=112)
+  Blk49/Ln11: 1(x=151,w=16) | |(x=192,w=18) | LALIT(x=225,w=86) | KESHRE(x=324,w=125) | 7(x=786,w=18) | 7(x=1009,w=19) | 100(x=1194,w=59) | )(x=1455,w=18) | fe)(x=1694,w=25) | 0(x=1885,w=19) | Yes(x=2149,w=56)
+  Blk49/Ln12: 2(x=150,w=17) | |(x=192,w=20) | HARSH(x=225,w=111) | JAIN(x=349,w=71) | 7(x=786,w=18) | 6(x=1009,w=19) | 85(x=1203,w=38) | 0(x=1455,w=18) | 0(x=1698,w=18) | 0(x=1885,w=19) | Yes(x=2149,w=56)
+  Blk49/Ln13: 3(x=148,w=17) | |(x=189,w=22) | ISHAN(x=225,w=99) | BANSAL(x=340,w=131) | 7(x=786,w=18) | 7(x=1009,w=19) | 100(x=1194,w=59) | fe)(x=1451,w=25) | )(x=1698,w=18) | 0(x=1885,w=19) | Yes(x=2149,w=56)
+  Blk49/Ln14: 4(x=148,w=19) | |(x=193,w=18) | NEERAJ(x=225,w=120) | SINGH(x=360,w=105) | 7(x=786,w=18) | 6(x=1009,w=19) | 85(x=1203,w=38) | )(x=1455,w=18) | 0(x=1698,w=18) | 0(x=1885,w=19) | Yes(x=2149,w=56)
+  Blk49/Ln15: 5(x=148,w=17) | |(x=189,w=22) | ASHISH(x=223,w=121) | AGRAWAL(x=357,w=174) | 6(x=786,w=18) | 6(x=1009,w=19) | 100(x=1194,w=59) | ie)(x=1451,w=25) | ie)(x=1694,w=25) | 0(x=1885,w=19) | No(x=2155,w=46)
+  Blk61/Ln1: Page(x=2178,w=77) | 16(x=2271,w=36) | of(x=2319,w=35) | 21(x=2365,w=38)

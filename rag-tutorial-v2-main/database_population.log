@@ -1,0 +1,750 @@
+2026-02-06 16:12:29,572 - memory_manager - INFO - Loaded 10 conversation turns
+2026-02-06 16:12:29,573 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:12:29,578 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:12:29,578 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:12:29,929 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2026-02-06 16:12:29,929 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-06 16:12:29,943 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:12:33,934 - memory_manager - INFO - Loaded 10 conversation turns
+2026-02-06 16:12:33,934 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:12:33,939 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:12:33,939 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:12:33,956 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:12:33,965 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:12:44,517 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:12:44] "GET / HTTP/1.1" 200 -
+2026-02-06 16:12:44,556 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:12:44] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:12:44,781 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:12:44] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:12:44,859 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:12:44] "GET /api/system-status HTTP/1.1" 200 -
+2026-02-06 16:12:45,018 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:12:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-06 16:13:15,924 - __main__ - INFO - Agentic query received: what is the annual report of 2024 and 2025 of each company?... (use_memory=True)
+2026-02-06 16:13:15,925 - agentic_query_handler - INFO - Query intent: {'query_type': 'explanation', 'keywords': ['annual', 'report', '2024', '2025', 'each'], 'needs_context': False, 'needs_reasoning': True, 'complexity': 'high'}
+2026-02-06 16:13:15,963 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-06 16:13:16,305 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:13:16,783 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:13:21,499 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:13:21] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:13:21,505 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:13:21] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:15:45,589 - __main__ - INFO - Agentic query received: If i have to start a company just like TCS so how can i start that and what should be my financial t... (use_memory=True)
+2026-02-06 16:15:45,590 - agentic_query_handler - INFO - Query intent: {'query_type': 'explanation', 'keywords': ['have', 'start', 'company', 'just', 'like'], 'needs_context': False, 'needs_reasoning': True, 'complexity': 'high'}
+2026-02-06 16:15:45,729 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:15:46,088 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:15:55,277 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:15:55] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:15:55,281 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:15:55] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:16:45,282 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:16:45] "[33mPOST /api/reset-all HTTP/1.1[0m" 404 -
+2026-02-06 16:16:52,147 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:16:52] "[33mPOST /api/reset-all HTTP/1.1[0m" 404 -
+2026-02-06 16:22:09,730 - memory_manager - INFO - Loaded 16 conversation turns
+2026-02-06 16:22:09,731 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:22:09,735 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:22:09,736 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:22:09,766 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2026-02-06 16:22:09,766 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-06 16:22:09,767 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:22:13,645 - memory_manager - INFO - Loaded 16 conversation turns
+2026-02-06 16:22:13,646 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:22:13,650 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:22:13,650 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:22:13,664 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:22:13,669 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:22:21,977 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:22:21] "[33mPOST /api/reset-all HTTP/1.1[0m" 404 -
+2026-02-06 16:22:30,998 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:22:30] "[33mPOST /api/upload-files HTTP/1.1[0m" 404 -
+2026-02-06 16:22:34,587 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:22:34] "[33mPOST /api/upload-files HTTP/1.1[0m" 404 -
+2026-02-06 16:22:38,085 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:22:38] "[33mPOST /api/upload-files HTTP/1.1[0m" 404 -
+2026-02-06 16:22:39,213 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:22:39] "[33mPOST /api/upload-files HTTP/1.1[0m" 404 -
+2026-02-06 16:22:44,432 - __main__ - INFO - Populate request: reset=False
+2026-02-06 16:22:44,432 - enterprise_populate_database - INFO - Starting database population: reset=False, validate_only=False
+2026-02-06 16:22:44,433 - enterprise_populate_database - INFO - Found 3 PDF files to process
+2026-02-06 16:23:06,800 - enterprise_populate_database - INFO - Successfully loaded 494 documents
+2026-02-06 16:23:06,865 - enterprise_populate_database - INFO - Split into 1774 chunks
+2026-02-06 16:23:06,866 - enterprise_populate_database - INFO - Created 1774 chunks from 494 documents
+2026-02-06 16:23:07,467 - enterprise_populate_database - INFO - Existing documents in DB: 1774
+2026-02-06 16:23:07,468 - enterprise_populate_database - INFO - All chunks already exist in database
+2026-02-06 16:23:07,470 - enterprise_populate_database - INFO - Database population complete. Stats: {'documents_loaded': 494, 'documents_failed': 0, 'chunks_created': 1774, 'chunks_added': 0, 'chunks_skipped': 1774, 'timestamp': '2026-02-06T16:12:33.935144'}
+2026-02-06 16:23:07,473 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:23:07] "POST /api/populate HTTP/1.1" 200 -
+2026-02-06 16:23:07,783 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:23:07] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:23:23,531 - __main__ - INFO - Populate request: reset=False
+2026-02-06 16:23:23,531 - enterprise_populate_database - INFO - Starting database population: reset=False, validate_only=False
+2026-02-06 16:23:23,531 - enterprise_populate_database - INFO - Found 3 PDF files to process
+2026-02-06 16:23:35,504 - __main__ - INFO - Agentic query received: What is the main topic?... (use_memory=True)
+2026-02-06 16:23:35,555 - agentic_query_handler - INFO - Query intent: {'query_type': 'explanation', 'keywords': ['main', 'topic?'], 'needs_context': False, 'needs_reasoning': True, 'complexity': 'low'}
+2026-02-06 16:23:36,920 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:23:39,280 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:23:43,156 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:23:43] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:23:43,256 - enterprise_populate_database - INFO - Successfully loaded 494 documents
+2026-02-06 16:23:43,318 - enterprise_populate_database - INFO - Split into 1774 chunks
+2026-02-06 16:23:43,318 - enterprise_populate_database - INFO - Created 1774 chunks from 494 documents
+2026-02-06 16:23:43,924 - enterprise_populate_database - INFO - Existing documents in DB: 1774
+2026-02-06 16:23:43,925 - enterprise_populate_database - INFO - All chunks already exist in database
+2026-02-06 16:23:43,928 - enterprise_populate_database - INFO - Database population complete. Stats: {'documents_loaded': 494, 'documents_failed': 0, 'chunks_created': 1774, 'chunks_added': 0, 'chunks_skipped': 1774, 'timestamp': '2026-02-06T16:12:33.935144'}
+2026-02-06 16:23:43,930 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:23:43] "POST /api/populate HTTP/1.1" 200 -
+2026-02-06 16:23:44,241 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:23:44] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:25:48,654 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\app_agentic.py', reloading
+2026-02-06 16:25:49,014 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:25:49,239 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\app_agentic.py', reloading
+2026-02-06 16:25:50,049 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:25:52,204 - memory_manager - INFO - Loaded 19 conversation turns
+2026-02-06 16:25:52,204 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:25:52,208 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:25:52,208 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:25:52,222 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:25:52,227 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:25:53,132 - memory_manager - INFO - Loaded 19 conversation turns
+2026-02-06 16:25:53,132 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:25:53,136 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:25:53,137 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:25:53,148 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:25:53,153 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:30:28,594 - __main__ - INFO - Agentic query received: Test query for JSON response... (use_memory=True)
+2026-02-06 16:30:28,595 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['test', 'query', 'json', 'response'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:30:28,614 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-06 16:30:29,569 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:30:31,316 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:30:35,469 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:35] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:30:36,941 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:36] "GET / HTTP/1.1" 200 -
+2026-02-06 16:30:36,953 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:36] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:30:37,187 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:37] "GET / HTTP/1.1" 200 -
+2026-02-06 16:30:37,269 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:37] "GET /api/system-status HTTP/1.1" 200 -
+2026-02-06 16:30:37,269 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:37] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:30:37,508 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:37] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:30:43,868 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:30:43,888 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:30:43] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 16:31:11,365 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:31:11,366 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:31:11,370 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:31:11,371 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:31:11,392 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2026-02-06 16:31:11,392 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-06 16:31:11,393 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:31:14,235 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:31:14,236 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:31:14,240 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:31:14,240 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:31:14,253 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:31:14,258 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:31:36,782 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:31:36,786 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:31:36] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 16:31:37,039 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:31:37,040 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:31:37] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 16:31:38,222 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:31:38] "GET / HTTP/1.1" 200 -
+2026-02-06 16:31:38,518 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:31:38] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:31:38,534 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:31:38] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:31:38,534 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:31:38] "GET /api/system-status HTTP/1.1" 200 -
+2026-02-06 16:31:47,778 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:31:47,779 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:31:47] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 16:39:44,793 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\validate_agentic_system.py', reloading
+2026-02-06 16:39:44,794 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\memory_manager.py', reloading
+2026-02-06 16:39:45,344 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:39:45,350 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:39:51,923 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:39:51,923 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:39:51,931 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:39:51,931 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:39:51,951 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:39:51,965 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:39:51,968 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:39:51,968 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:39:51,980 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:39:51,981 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:39:52,011 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:39:52,021 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:39:52,046 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:39:52] "GET / HTTP/1.1" 200 -
+2026-02-06 16:39:52,065 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:39:52] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:39:52,066 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:39:52] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:39:52,370 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:39:52] "GET /api/system-status HTTP/1.1" 200 -
+2026-02-06 16:39:57,740 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:39:57,744 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:39:57] "[35m[1mPOST /api/reset-all HTTP/1.1[0m" 500 -
+2026-02-06 16:44:10,348 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:44:10,349 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:44:10,355 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:44:10,355 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:44:10,387 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2026-02-06 16:44:10,387 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-06 16:44:10,389 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:44:14,246 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:44:14,246 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:44:14,251 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:44:14,252 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:44:14,270 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:44:14,277 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:44:32,625 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:44:32] "GET / HTTP/1.1" 200 -
+2026-02-06 16:44:32,641 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:44:32] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:44:32,881 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:44:32] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:44:32,946 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:44:32] "GET /api/system-status HTTP/1.1" 200 -
+2026-02-06 16:44:42,213 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:44:42,215 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:44:42] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 16:45:02,589 - __main__ - INFO - Populate request: reset=False
+2026-02-06 16:45:02,589 - enterprise_populate_database - INFO - Starting database population: reset=False, validate_only=False
+2026-02-06 16:45:02,590 - enterprise_populate_database - INFO - Found 3 PDF files to process
+2026-02-06 16:45:25,078 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:45:25,088 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:45:25] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 16:45:25,146 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:45:25,154 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:45:25] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 16:45:28,371 - __main__ - INFO - Populate request: reset=False
+2026-02-06 16:45:28,378 - enterprise_populate_database - INFO - Starting database population: reset=False, validate_only=False
+2026-02-06 16:45:28,400 - enterprise_populate_database - INFO - Found 3 PDF files to process
+2026-02-06 16:45:28,725 - enterprise_populate_database - INFO - Successfully loaded 494 documents
+2026-02-06 16:45:28,820 - enterprise_populate_database - INFO - Split into 1774 chunks
+2026-02-06 16:45:28,821 - enterprise_populate_database - INFO - Created 1774 chunks from 494 documents
+2026-02-06 16:45:30,650 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-06 16:45:31,198 - enterprise_populate_database - INFO - Existing documents in DB: 1774
+2026-02-06 16:45:31,212 - enterprise_populate_database - INFO - All chunks already exist in database
+2026-02-06 16:45:31,242 - enterprise_populate_database - INFO - Database population complete. Stats: {'documents_loaded': 494, 'documents_failed': 0, 'chunks_created': 1774, 'chunks_added': 0, 'chunks_skipped': 1774, 'timestamp': '2026-02-06T16:39:51.924336'}
+2026-02-06 16:45:31,255 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:45:31] "POST /api/populate HTTP/1.1" 200 -
+2026-02-06 16:45:31,588 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:45:31] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:45:56,071 - enterprise_populate_database - INFO - Successfully loaded 494 documents
+2026-02-06 16:45:56,165 - enterprise_populate_database - INFO - Split into 1774 chunks
+2026-02-06 16:45:56,165 - enterprise_populate_database - INFO - Created 1774 chunks from 494 documents
+2026-02-06 16:45:57,144 - enterprise_populate_database - INFO - Existing documents in DB: 1774
+2026-02-06 16:45:57,146 - enterprise_populate_database - INFO - All chunks already exist in database
+2026-02-06 16:45:57,150 - enterprise_populate_database - INFO - Database population complete. Stats: {'documents_loaded': 494, 'documents_failed': 0, 'chunks_created': 1774, 'chunks_added': 0, 'chunks_skipped': 1774, 'timestamp': '2026-02-06T16:39:51.924336'}
+2026-02-06 16:45:57,152 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:45:57] "POST /api/populate HTTP/1.1" 200 -
+2026-02-06 16:45:57,472 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:45:57] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:45:59,791 - __main__ - INFO - Agentic query received: what is the fy24 quater1 data?... (use_memory=True)
+2026-02-06 16:45:59,792 - agentic_query_handler - INFO - Query intent: {'query_type': 'explanation', 'keywords': ['fy24', 'quater1', 'data?'], 'needs_context': False, 'needs_reasoning': True, 'complexity': 'low'}
+2026-02-06 16:45:59,954 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:46:00,404 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:46:06,059 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:46:06] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:46:06,378 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:46:06] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:46:36,314 - __main__ - INFO - Populate request: reset=False
+2026-02-06 16:46:36,315 - enterprise_populate_database - INFO - Starting database population: reset=False, validate_only=False
+2026-02-06 16:46:36,315 - enterprise_populate_database - INFO - Found 3 PDF files to process
+2026-02-06 16:47:03,521 - enterprise_populate_database - INFO - Successfully loaded 494 documents
+2026-02-06 16:47:03,619 - enterprise_populate_database - INFO - Split into 1774 chunks
+2026-02-06 16:47:03,620 - enterprise_populate_database - INFO - Created 1774 chunks from 494 documents
+2026-02-06 16:47:04,619 - enterprise_populate_database - INFO - Existing documents in DB: 1774
+2026-02-06 16:47:04,621 - enterprise_populate_database - INFO - All chunks already exist in database
+2026-02-06 16:47:04,626 - enterprise_populate_database - INFO - Database population complete. Stats: {'documents_loaded': 494, 'documents_failed': 0, 'chunks_created': 1774, 'chunks_added': 0, 'chunks_skipped': 1774, 'timestamp': '2026-02-06T16:39:51.924336'}
+2026-02-06 16:47:04,629 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:47:04] "POST /api/populate HTTP/1.1" 200 -
+2026-02-06 16:47:04,952 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:47:04] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:47:11,114 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:47:11] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:47:13,066 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:47:13] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:47:13,318 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:47:13] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:47:13,379 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:47:13] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:48:19,491 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:48:19,492 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:48:19,629 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:48:20,005 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:48:28,477 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:48:28] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:48:28,482 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:48:28] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:49:06,582 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:49:06,583 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:49:06,584 - memory_manager - INFO - Using cached documents for query (age: 47.0s)
+2026-02-06 16:49:06,584 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:49:06,589 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:06] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:49:06,839 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:06] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:49:10,298 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:49:10,299 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:49:10,300 - memory_manager - INFO - Using cached documents for query (age: 50.7s)
+2026-02-06 16:49:10,300 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:49:10,302 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:10] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:49:10,610 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:10] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:49:11,340 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:49:11,341 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:49:11,342 - memory_manager - INFO - Using cached documents for query (age: 51.7s)
+2026-02-06 16:49:11,342 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:49:11,343 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:11] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:49:11,652 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:11] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:49:17,283 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:49:17,284 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:49:17,400 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:49:17,768 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:49:25,700 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:25] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:49:26,015 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:26] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:49:58,868 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:49:58,869 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:49:58,870 - memory_manager - INFO - Using cached documents for query (age: 41.5s)
+2026-02-06 16:49:58,870 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:49:58,871 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:58] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:49:59,180 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:49:59] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:50:00,526 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:50:00,527 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:50:00,528 - memory_manager - INFO - Using cached documents for query (age: 43.1s)
+2026-02-06 16:50:00,528 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:50:00,530 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:00] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:50:00,839 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:00] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:50:03,811 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:50:03,812 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:50:03,813 - memory_manager - INFO - Using cached documents for query (age: 46.4s)
+2026-02-06 16:50:03,813 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:50:03,815 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:03] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:50:04,139 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:04] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:50:11,492 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:50:11,493 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:50:11,494 - memory_manager - INFO - Using cached documents for query (age: 111.9s)
+2026-02-06 16:50:11,494 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:50:11,496 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:11] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:50:11,805 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:11] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:50:13,462 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:50:13,463 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:50:13,464 - memory_manager - INFO - Using cached documents for query (age: 113.8s)
+2026-02-06 16:50:13,464 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:50:13,466 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:13] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:50:13,780 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:13] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:50:14,033 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:50:14,033 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:50:14,034 - memory_manager - INFO - Using cached documents for query (age: 114.4s)
+2026-02-06 16:50:14,034 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:50:14,036 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:14] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:50:14,269 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:14] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:50:14,345 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:50:14,346 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:50:14,347 - memory_manager - INFO - Using cached documents for query (age: 114.7s)
+2026-02-06 16:50:14,347 - agentic_query_handler - ERROR - Error in agentic query: 'dict' object has no attribute 'metadata'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 109, in query_with_planning
+    result = self._execute_plan(plan, query_text, relevant_history, verbose)
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\agentic_query_handler.py", line 216, in _execute_plan
+    [{"id": d.metadata.get("id"), "content": d.page_content[:200]} for d in documents],
+            ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'metadata'
+2026-02-06 16:50:14,348 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:14] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:50:14,505 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:14] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:50:23,036 - __main__ - INFO - Agentic query received: what should i do to improve the data for 2021 year so i can get better results just like other compa... (use_memory=True)
+2026-02-06 16:50:23,036 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['should', 'improve', 'data', '2021', 'year'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'high'}
+2026-02-06 16:50:23,168 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:50:23,540 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 16:50:29,305 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:29] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 16:50:29,625 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:50:29] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:55:18,343 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\app_agentic.py', reloading
+2026-02-06 16:55:18,841 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\app_agentic.py', reloading
+2026-02-06 16:55:19,113 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:55:19,313 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:55:24,248 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:55:24,248 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:55:24,254 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:55:24,254 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:55:24,307 - memory_manager - INFO - Loaded 20 conversation turns
+2026-02-06 16:55:24,307 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:55:24,312 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:55:24,313 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:57:41,375 - __main__ - ERROR - Unhandled exception: 405 Method Not Allowed: The method is not allowed for the requested URL.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 624, in match
+    raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.
+2026-02-06 16:57:41,381 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:57:41] "[35m[1mGET /api/query HTTP/1.1[0m" 500 -
+2026-02-06 16:57:41,426 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:57:41,429 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:57:41] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-02-06 16:58:43,171 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:58:43,174 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:43] "[35m[1mGET /api/ HTTP/1.1[0m" 500 -
+2026-02-06 16:58:43,194 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:58:43,196 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:43] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-02-06 16:58:49,461 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:49] "GET / HTTP/1.1" 200 -
+2026-02-06 16:58:49,477 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:49] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 16:58:49,480 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:49] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 16:58:49,480 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:49] "GET /api/system-status HTTP/1.1" 200 -
+2026-02-06 16:58:49,600 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 16:58:49,602 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:49] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-02-06 16:58:54,051 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 16:58:54] "POST /api/export-audit-logs HTTP/1.1" 200 -
+2026-02-06 16:59:54,458 - __main__ - INFO - Agentic query received: what were the revenue numbers?... (use_memory=True)
+2026-02-06 16:59:54,459 - agentic_query_handler - INFO - Query intent: {'query_type': 'general', 'keywords': ['revenue', 'numbers?'], 'needs_context': False, 'needs_reasoning': False, 'complexity': 'low'}
+2026-02-06 16:59:54,490 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-06 16:59:55,916 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-06 16:59:58,213 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-06 17:00:03,340 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:03] "POST /api/query HTTP/1.1" 200 -
+2026-02-06 17:00:03,346 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:03] "GET /api/audit-logs HTTP/1.1" 200 -
+2026-02-06 17:00:33,894 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:33] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 17:00:34,199 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:34] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 17:00:34,407 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:34] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 17:00:34,614 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:34] "GET /api/documents HTTP/1.1" 200 -
+2026-02-06 17:00:42,410 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 17:00:42,412 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:42] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-06 17:00:44,629 - __main__ - ERROR - Unhandled exception: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "E:\Project\RAG copy\Ragvenv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-02-06 17:00:44,632 - werkzeug - INFO - 127.0.0.1 - - [06/Feb/2026 17:00:44] "[35m[1mPOST /api/upload-files HTTP/1.1[0m" 500 -
+2026-02-12 16:33:26,517 - __main__ - INFO - Starting database population: reset=True, validate_only=False
+2026-02-12 16:33:26,518 - __main__ - INFO - Found 5 PDF files to process
+2026-02-12 16:33:26,519 - __main__ - WARNING - Permission denied deleting chroma, retrying...
+2026-02-12 16:33:27,568 - __main__ - WARNING - Permission denied deleting chroma, retrying...
+2026-02-12 16:33:28,642 - __main__ - WARNING - Permission denied deleting chroma, retrying...
+2026-02-12 16:33:29,720 - __main__ - WARNING - Permission denied deleting chroma, retrying...
+2026-02-12 16:33:30,797 - __main__ - ERROR - Failed to delete chroma after 5 attempts
+2026-02-12 16:33:30,798 - __main__ - ERROR - Database population failed: [WinError 32] The process cannot access the file because it is being used by another process: 'chroma\\585d0594-0914-47a7-985d-e528a32d1ac2\\data_level0.bin'
+Traceback (most recent call last):
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\enterprise_populate_database.py", line 72, in populate
+    self._clear_database()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Project\RAG copy\rag-tutorial-v2-main\enterprise_populate_database.py", line 222, in _clear_database
+    shutil.rmtree(chroma_path)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 790, in rmtree
+    return _rmtree_unsafe(path, onexc)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 629, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 625, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'chroma\\585d0594-0914-47a7-985d-e528a32d1ac2\\data_level0.bin'
+2026-02-12 17:06:28,602 - __main__ - INFO - Starting database population: reset=True, validate_only=False
+2026-02-12 17:06:28,603 - __main__ - INFO - Found 1 PDF files to process
+2026-02-12 17:06:28,604 - __main__ - INFO - Cleared existing database
+2026-02-12 17:06:28,606 - table_extractor - INFO - Processing 1 PDF file(s) with table extraction...
+2026-02-12 17:06:28,606 - table_extractor - INFO - Processing: Annual_Return_2025.pdf
+2026-02-12 17:06:28,704 - table_extractor - INFO - Detected scanned PDF: data\Annual_Return_2025.pdf — using OCR pipeline
+2026-02-12 17:06:32,535 - table_extractor - INFO -   OCR page 0: 1659 chars extracted
+2026-02-12 17:06:35,591 - table_extractor - INFO -   OCR page 1: 1435 chars extracted
+2026-02-12 17:06:37,799 - table_extractor - INFO -   OCR page 2: 1054 chars extracted
+2026-02-12 17:06:39,761 - table_extractor - INFO -   OCR page 3: 879 chars extracted
+2026-02-12 17:06:41,854 - table_extractor - INFO -   OCR page 4: 902 chars extracted
+2026-02-12 17:06:44,095 - table_extractor - INFO -   OCR page 5: 944 chars extracted
+2026-02-12 17:06:46,128 - table_extractor - INFO -   OCR page 6: 799 chars extracted
+2026-02-12 17:06:47,979 - table_extractor - INFO -   OCR page 7: 822 chars extracted
+2026-02-12 17:06:49,869 - table_extractor - INFO -   OCR page 8: 735 chars extracted
+2026-02-12 17:06:51,619 - table_extractor - INFO -   OCR page 9: 492 chars extracted
+2026-02-12 17:06:53,728 - table_extractor - INFO -   OCR page 10: 434 chars extracted
+2026-02-12 17:06:55,693 - table_extractor - INFO -   OCR page 11: 704 chars extracted
+2026-02-12 17:06:57,645 - table_extractor - INFO -   OCR page 12: 707 chars extracted
+2026-02-12 17:06:59,852 - table_extractor - INFO -   OCR page 13: 957 chars extracted
+2026-02-12 17:07:01,906 - table_extractor - INFO -   OCR page 14: 796 chars extracted
+2026-02-12 17:07:03,713 - table_extractor - INFO -   OCR page 15: 529 chars extracted
+2026-02-12 17:07:05,619 - table_extractor - INFO -   OCR page 16: 606 chars extracted
+2026-02-12 17:07:08,242 - table_extractor - INFO -   OCR page 17: 1085 chars extracted
+2026-02-12 17:07:12,472 - table_extractor - INFO -   OCR page 18: 3824 chars extracted
+2026-02-12 17:07:15,680 - table_extractor - INFO -   OCR page 19: 1779 chars extracted
+2026-02-12 17:07:18,490 - table_extractor - INFO -   OCR page 20: 1425 chars extracted
+2026-02-12 17:07:22,110 - table_extractor - INFO -   OCR detected 1 table(s) on page 0
+2026-02-12 17:07:25,115 - table_extractor - INFO -   OCR detected 1 table(s) on page 1
+2026-02-12 17:07:27,374 - table_extractor - INFO -   OCR detected 1 table(s) on page 2
+2026-02-12 17:07:29,584 - table_extractor - INFO -   OCR detected 1 table(s) on page 3
+2026-02-12 17:07:31,709 - table_extractor - INFO -   OCR detected 1 table(s) on page 4
+2026-02-12 17:07:34,760 - table_extractor - INFO -   OCR detected 1 table(s) on page 5
+2026-02-12 17:07:37,074 - table_extractor - INFO -   OCR detected 1 table(s) on page 6
+2026-02-12 17:07:39,122 - table_extractor - INFO -   OCR detected 1 table(s) on page 7
+2026-02-12 17:07:41,112 - table_extractor - INFO -   OCR detected 1 table(s) on page 8
+2026-02-12 17:07:43,167 - table_extractor - INFO -   OCR detected 1 table(s) on page 9
+2026-02-12 17:07:45,613 - table_extractor - INFO -   OCR detected 1 table(s) on page 10
+2026-02-12 17:07:47,773 - table_extractor - INFO -   OCR detected 1 table(s) on page 11
+2026-02-12 17:07:49,987 - table_extractor - INFO -   OCR detected 1 table(s) on page 12
+2026-02-12 17:07:52,465 - table_extractor - INFO -   OCR detected 1 table(s) on page 13
+2026-02-12 17:07:54,788 - table_extractor - INFO -   OCR detected 1 table(s) on page 14
+2026-02-12 17:07:56,872 - table_extractor - INFO -   OCR detected 1 table(s) on page 15
+2026-02-12 17:07:59,470 - table_extractor - INFO -   OCR detected 1 table(s) on page 16
+2026-02-12 17:08:02,074 - table_extractor - INFO -   OCR detected 1 table(s) on page 17
+2026-02-12 17:08:06,435 - table_extractor - INFO -   OCR detected 1 table(s) on page 18
+2026-02-12 17:08:09,789 - table_extractor - INFO -   OCR detected 1 table(s) on page 19
+2026-02-12 17:08:12,707 - table_extractor - INFO -   OCR detected 1 table(s) on page 20
+2026-02-12 17:08:12,707 - table_extractor - INFO - Total: 21 table(s) from 21 OCR'd pages in data\Annual_Return_2025.pdf
+2026-02-12 17:08:12,713 - table_extractor - INFO - Extraction complete: 21 pages from 1 files (1 contain tables)
+2026-02-12 17:08:12,713 - __main__ - INFO - Successfully loaded 21 pages with table extraction (21 pages contain tables)
+2026-02-12 17:08:12,721 - __main__ - INFO - Split into 142 chunks
+2026-02-12 17:08:12,721 - __main__ - INFO - Created 142 chunks from 21 documents
+2026-02-12 17:08:14,111 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-12 17:08:14,315 - __main__ - INFO - Existing documents in DB: 0
+2026-02-12 17:08:17,560 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-12 17:08:17,810 - __main__ - INFO - Added 142 new chunks to database
+2026-02-12 17:08:17,812 - __main__ - INFO - Database population complete. Stats: {'documents_loaded': 21, 'documents_failed': 0, 'chunks_created': 142, 'chunks_added': 142, 'chunks_skipped': 0, 'timestamp': '2026-02-12T17:06:28.602422'}
+2026-02-12 17:30:46,353 - __main__ - INFO - Starting database population: reset=True, validate_only=False
+2026-02-12 17:30:46,354 - __main__ - INFO - Found 1 PDF files to process
+2026-02-12 17:30:46,356 - __main__ - INFO - Cleared existing database
+2026-02-12 17:30:46,374 - table_extractor - INFO - Processing 1 PDF(s) with table extraction...
+2026-02-12 17:30:46,375 - table_extractor - INFO - Processing: Annual_Return_2025.pdf
+2026-02-12 17:30:51,392 - table_extractor - INFO -   Page 0: 1637 chars, 2 table(s) [4r×6c/5r×5c]
+2026-02-12 17:30:55,207 - table_extractor - INFO -   Page 1: 1503 chars, 2 table(s) [3r×7c/7r×6c]
+2026-02-12 17:30:58,027 - table_extractor - INFO -   Page 2: 1203 chars, 2 table(s) [5r×6c/2r×4c]
+2026-02-12 17:31:00,591 - table_extractor - INFO -   Page 3: 992 chars, 2 table(s) [2r×4c/2r×4c]
+2026-02-12 17:31:03,185 - table_extractor - INFO -   Page 4: 1048 chars, 1 table(s) [13r×3c]
+2026-02-12 17:31:06,381 - table_extractor - INFO -   Page 5: 1436 chars, 1 table(s) [19r×7c]
+2026-02-12 17:31:09,070 - table_extractor - INFO -   Page 6: 1116 chars, 2 table(s) [10r×8c/8r×4c]
+2026-02-12 17:31:11,478 - table_extractor - INFO -   Page 7: 934 chars, 2 table(s) [5r×6c/2r×8c]
+2026-02-12 17:31:13,968 - table_extractor - INFO -   Page 8: 966 chars, 1 table(s) [5r×4c]
+2026-02-12 17:31:16,292 - table_extractor - INFO -   Page 9: 765 chars, 1 table(s) [5r×6c]
+2026-02-12 17:31:19,052 - table_extractor - INFO -   Page 10: 803 chars, 1 table(s) [17r×9c]
+2026-02-12 17:31:21,583 - table_extractor - INFO -   Page 11: 1013 chars, 2 table(s) [7r×7c/6r×4c]
+2026-02-12 17:31:24,266 - table_extractor - INFO -   Page 12: 1056 chars, 3 table(s) [6r×4c/8r×9c/2r×7c]
+2026-02-12 17:31:27,383 - table_extractor - INFO -   Page 13: 1397 chars, 2 table(s) [5r×6c/10r×6c]
+2026-02-12 17:31:30,184 - table_extractor - INFO -   Page 14: 1156 chars, 3 table(s) [3r×5c/3r×6c/2r×4c]
+2026-02-12 17:31:32,759 - table_extractor - INFO -   Page 15: 913 chars, 3 table(s) [6r×5c/2r×5c/15r×5c]
+2026-02-12 17:31:35,679 - table_extractor - INFO -   Page 16: 1219 chars, 3 table(s) [4r×9c/4r×8c/7r×6c]
+2026-02-12 17:31:38,809 - table_extractor - INFO -   Page 17: 1080 chars, 1 table(s) [5r×9c]
+2026-02-12 17:31:44,505 - table_extractor - INFO -   Page 18: 3908 chars, 1 table(s) [4r×7c]
+2026-02-12 17:31:48,727 - table_extractor - INFO -   Page 19: 1851 chars, 1 table(s) [3r×3c]
+2026-02-12 17:31:52,379 - table_extractor - INFO -   Page 20: 1488 chars, 1 table(s) [4r×4c]
+2026-02-12 17:31:52,380 - table_extractor - INFO -   Total: 37 table(s) from 21 pages
+2026-02-12 17:31:52,383 - table_extractor - INFO - Done: 21 pages from 1 files
+2026-02-12 17:31:52,383 - __main__ - INFO - Successfully loaded 21 pages with table extraction (21 pages contain tables)
+2026-02-12 17:31:52,386 - __main__ - INFO - Split into 80 chunks
+2026-02-12 17:31:52,386 - __main__ - INFO - Created 80 chunks from 21 documents
+2026-02-12 17:31:53,350 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-12 17:31:53,508 - __main__ - INFO - Existing documents in DB: 0
+2026-02-12 17:31:55,561 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-02-12 17:31:55,682 - __main__ - INFO - Added 80 new chunks to database
+2026-02-12 17:31:55,683 - __main__ - INFO - Database population complete. Stats: {'documents_loaded': 21, 'documents_failed': 0, 'chunks_created': 80, 'chunks_added': 80, 'chunks_skipped': 0, 'timestamp': '2026-02-12T17:30:46.353651'}

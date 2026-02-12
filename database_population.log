@@ -1,0 +1,34 @@
+2026-02-06 16:29:47,820 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:29:47,824 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:29:47,824 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:29:47,848 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2026-02-06 16:29:47,848 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-06 16:29:47,849 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:29:50,711 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:29:50,714 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:29:50,714 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:29:50,726 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:29:50,731 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:39:45,078 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\memory_manager.py', reloading
+2026-02-06 16:39:45,564 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:39:51,909 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:39:51,923 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:39:51,924 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:39:51,953 - werkzeug - WARNING -  * Debugger is active!
+2026-02-06 16:39:51,965 - werkzeug - INFO -  * Debugger PIN: 393-959-413
+2026-02-06 16:55:19,047 - werkzeug - INFO -  * Detected change in 'E:\\Project\\RAG copy\\rag-tutorial-v2-main\\app_agentic.py', reloading
+2026-02-06 16:55:19,547 - werkzeug - INFO -  * Restarting with stat
+2026-02-06 16:55:24,450 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:55:24,456 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:55:24,457 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:57:14,355 - agentic_query_handler - INFO - AgenticRAGQueryHandler initialized with memory support
+2026-02-06 16:57:14,360 - __main__ - INFO - Starting Agentic RAG Web Server
+2026-02-06 16:57:14,360 - __main__ - INFO - Features enabled: Memory, Planning, Tool Orchestration, Context Management
+2026-02-06 16:57:14,374 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2026-02-06 16:57:14,374 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
