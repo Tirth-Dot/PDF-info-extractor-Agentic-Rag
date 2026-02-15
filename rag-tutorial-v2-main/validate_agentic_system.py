@@ -48,7 +48,7 @@ def check_required_packages():
         'flask': 'flask',
         'langchain': 'langchain',
         'langchain-chroma': 'langchain_chroma',
-        'langchain-ollama': 'langchain_ollama',
+        # 'langchain-ollama': 'langchain_ollama',  # Skipped as we fallback to community
         'chromadb': 'chromadb',
         'pypdf': 'pypdf',
         'pytest': 'pytest',

@@ -17,7 +17,8 @@ class Config:
     # Ollama Configuration
     OLLAMA_HOST: str = os.getenv("OLLAMA_HOST", "http://localhost:11434")
     EMBEDDING_MODEL: str = os.getenv("EMBEDDING_MODEL", "nomic-embed-text")
-    LLM_MODEL: str = os.getenv("LLM_MODEL", "mistral")
+    LLM_MODEL: str = os.getenv("LLM_MODEL", "gpt-oss:120b-cloud")
+    OLLAMA_NUM_CTX: int = int(os.getenv("OLLAMA_NUM_CTX", "1024"))
     QUERY_TIMEOUT: int = int(os.getenv("QUERY_TIMEOUT", "60"))
     
     # Logging Configuration
@@ -26,9 +27,9 @@ class Config:
     AUDIT_LOG_PATH: str = os.getenv("AUDIT_LOG_PATH", "audit_logs")
     
     # Processing Configuration
-    CHUNK_SIZE: int = int(os.getenv("CHUNK_SIZE", "800"))
-    CHUNK_OVERLAP: int = int(os.getenv("CHUNK_OVERLAP", "80"))
-    NUM_SEARCH_RESULTS: int = int(os.getenv("NUM_SEARCH_RESULTS", "5"))
+    CHUNK_SIZE: int = int(os.getenv("CHUNK_SIZE", "2000"))
+    CHUNK_OVERLAP: int = int(os.getenv("CHUNK_OVERLAP", "200"))
+    NUM_SEARCH_RESULTS: int = int(os.getenv("NUM_SEARCH_RESULTS", "20"))
     
     # Security Configuration
     ENABLE_AUDIT_TRAIL: bool = os.getenv("ENABLE_AUDIT_TRAIL", "true").lower() == "true"

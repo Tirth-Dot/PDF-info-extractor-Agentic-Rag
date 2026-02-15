@@ -1,6 +1,7 @@
 """
 Enterprise Database Population Handler
-Adds error handling, validation, and batch processing for production environments
+Adds error handling, validation, and batch processing for production environments.
+Uses Advanced PDF Loader for structured table extraction and image captioning.
 """
 
 import argparse
@@ -11,11 +12,10 @@ from pathlib import Path
 from typing import List, Dict
 from datetime import datetime
 
-from langchain_community.document_loaders import PyPDFDirectoryLoader
-from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.documents import Document
 from get_embedding_function import get_embedding_function
 from langchain_community.vectorstores import Chroma
+from advanced_pdf_loader import AdvancedPDFDirectoryLoader, table_aware_split
 
 # Configure logging
 logging.basicConfig(
@@ -118,42 +118,20 @@ class EnterpriseDatabasePopulator:
         return True
     
     def _load_documents_safe(self) -> List[Document]:
-        """Load documents with table-aware extraction (pdfplumber) and fallback"""
+        """Load documents with advanced extraction (tables only)"""
         try:
-            from table_extractor import load_documents_with_tables
-            documents = load_documents_with_tables(self.data_path)
-            if documents:
-                table_docs = [d for d in documents if d.metadata.get("has_tables", False)]
-                logger.info(
-                    f"Successfully loaded {len(documents)} pages with table extraction "
-                    f"({len(table_docs)} pages contain tables)"
-                )
-                return documents
-            else:
-                logger.warning("Table extractor returned no documents, falling back to PyPDFDirectoryLoader")
-        except Exception as e:
-            logger.warning(f"Table extraction failed, falling back to PyPDFDirectoryLoader: {e}")
-        
-        # Fallback to original PyPDFDirectoryLoader
-        try:
-            document_loader = PyPDFDirectoryLoader(self.data_path)
-            documents = document_loader.load()
-            logger.info(f"Fallback: loaded {len(documents)} documents via PyPDFDirectoryLoader")
+            loader = AdvancedPDFDirectoryLoader(self.data_path)
+            documents = loader.load()
+            logger.info(f"Successfully loaded {len(documents)} documents (with table extraction)")
             return documents
         except Exception as e:
             logger.error(f"Failed to load documents: {e}", exc_info=True)
             return []
     
     def _split_documents(self, documents: List[Document]) -> List[Document]:
-        """Split documents into chunks"""
-        text_splitter = RecursiveCharacterTextSplitter(
-            chunk_size=CHUNK_SIZE,
-            chunk_overlap=CHUNK_OVERLAP,
-            length_function=len,
-            is_separator_regex=False,
-        )
-        chunks = text_splitter.split_documents(documents)
-        logger.info(f"Split into {len(chunks)} chunks")
+        """Apply table-aware splitting (tables/images stay atomic, text is chunked)"""
+        chunks = table_aware_split(documents)
+        logger.info(f"Table-aware split into {len(chunks)} chunks")
         return chunks
     
     def _add_to_chroma(self, chunks: List[Document]) -> None:
@@ -177,9 +155,30 @@ class EnterpriseDatabasePopulator:
             
             if new_chunks:
                 new_chunk_ids = [chunk.metadata["id"] for chunk in new_chunks]
-                db.add_documents(new_chunks, ids=new_chunk_ids)
-                self.stats["chunks_added"] = len(new_chunks)
-                logger.info(f"Added {len(new_chunks)} new chunks to database")
+                
+                # Add in batches to handle potential embedding errors gracefully
+                BATCH_SIZE = 100
+                for i in range(0, len(new_chunks), BATCH_SIZE):
+                    batch = new_chunks[i:i + BATCH_SIZE]
+                    batch_ids = new_chunk_ids[i:i + BATCH_SIZE]
+                    try:
+                        db.add_documents(batch, ids=batch_ids)
+                        # Only increment if successful, as individual retries will add to stats
+                        # Reset chunks_added for this method call to accurately reflect new additions
+                        if i == 0: self.stats["chunks_added"] = 0 
+                        self.stats["chunks_added"] += len(batch)
+                    except Exception as e:
+                        logger.warning(f"Batch {i//BATCH_SIZE + 1} failed ({e}), retrying individually...")
+                        # Retry individually to skip only problematic chunks
+                        for doc, doc_id in zip(batch, batch_ids):
+                            try:
+                                db.add_documents([doc], ids=[doc_id])
+                                self.stats["chunks_added"] += 1
+                            except Exception as inner_e:
+                                logger.warning(f"Skipped oversized chunk {doc_id}: {inner_e}")
+                                self.stats["chunks_skipped"] += 1
+                                
+                logger.info(f"Added {self.stats['chunks_added']} new documents to ChromaDB")
             else:
                 logger.info("All chunks already exist in database")
                 

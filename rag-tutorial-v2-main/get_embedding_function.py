@@ -1,4 +1,8 @@
-from langchain_ollama import OllamaEmbeddings
+try:
+    from langchain_ollama import OllamaEmbeddings
+except ImportError:
+    from langchain_community.embeddings import OllamaEmbeddings
+
 from langchain_community.embeddings.bedrock import BedrockEmbeddings
 
 

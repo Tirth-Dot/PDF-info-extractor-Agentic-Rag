@@ -1,5 +1,6 @@
 from query_data import query_rag
-from langchain_ollama import OllamaLLM  # Updated import
+from langchain_community.llms import Ollama as OllamaLLM
+from config import Config
 
 EVAL_PROMPT = """
 Expected Response: {expected_response}
@@ -29,7 +30,7 @@ def query_and_validate(question: str, expected_response: str):
         actual_response=response_text,
     )
 
-    model = OllamaLLM(model="mistral")  # Updated class name
+    model = OllamaLLM(model=Config.LLM_MODEL, num_ctx=Config.OLLAMA_NUM_CTX)  # Updated class name
     evaluation_results_str = model.invoke(prompt)
     evaluation_results_str_cleaned = evaluation_results_str.strip().lower()
 

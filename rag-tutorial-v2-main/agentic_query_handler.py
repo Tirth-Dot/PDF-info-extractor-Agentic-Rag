@@ -12,9 +12,14 @@ from dataclasses import dataclass
 
 from langchain_chroma import Chroma
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_ollama import OllamaLLM
+try:
+    from langchain_ollama import OllamaLLM
+except ImportError:
+    from langchain_community.llms import Ollama as OllamaLLM
+
 from get_embedding_function import get_embedding_function
 from memory_manager import ConversationMemory, ContextManager, QueryAnalyzer
+from config import Config
 
 logger = logging.getLogger(__name__)
 
@@ -57,8 +62,8 @@ class AgenticRAGQueryHandler:
         
         # Initialize core components
         self.embedding_function = get_embedding_function()
-        self.llm = OllamaLLM(model="mistral", temperature=0.3)
-        self.planning_llm = OllamaLLM(model="mistral", temperature=0.1)
+        self.llm = OllamaLLM(model=Config.LLM_MODEL, temperature=0.3, num_ctx=Config.OLLAMA_NUM_CTX)
+        self.planning_llm = OllamaLLM(model=Config.LLM_MODEL, temperature=0.1, num_ctx=Config.OLLAMA_NUM_CTX)
         
         # Initialize memory and context
         self.enable_memory = enable_memory

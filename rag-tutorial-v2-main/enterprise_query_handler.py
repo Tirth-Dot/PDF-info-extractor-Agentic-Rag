@@ -11,10 +11,15 @@ from typing import Dict, List, Optional
 from pathlib import Path
 import argparse
 
-from langchain_chroma import Chroma
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_ollama import OllamaLLM
+try:
+    from langchain_ollama import OllamaLLM
+except ImportError:
+    from langchain_community.llms import Ollama as OllamaLLM
+
 from get_embedding_function import get_embedding_function
+from hybrid_retriever import HybridRetriever
+from config import Config
 
 # Configure logging for audit trails
 logging.basicConfig(
@@ -32,29 +37,44 @@ AUDIT_LOG_PATH = "audit_logs"
 QUERY_TIMEOUT_SECONDS = 60
 
 PROMPT_TEMPLATE = """
-Answer the question based only on the following context.
+You are an expert financial data analyst. Answer the question using the following context as your primary evidence.
 
-IMPORTANT INSTRUCTIONS FOR READING THE CONTEXT:
-1. The context may come from scanned/OCR'd PDF documents. Minor character errors
-   are possible (e.g., "fe)" or "ie)" might actually be "0", "|" in numbers is
-   a scanning artifact). Use your best judgement to interpret such errors.
-2. Markdown tables enclosed in [TABLE] and [/TABLE] tags represent structured data:
-   - The first row is the header with column names
-   - Each subsequent row contains data values aligned to those columns
-   - Use column headers and row values to answer questions about specific data
-3. Key-value pairs may appear as **Label**: Value — use these for specific facts
-   like dates, names, amounts, and identifiers.
-4. The same data may appear in both flowing text AND a structured table — prefer
-   the structured table version when both are available.
+IMPORTANT RULES:
+1. The context may contain tables in Markdown format and structured "Header: Value" data.
+2. Pay VERY close attention to ALL tables - extract exact numbers and compare values.
+3. **Financial Terminology & Synonyms (CRITICAL):**
+   - **"Sales" IS EXACTLY THE SAME AS "Revenue", "Turnover", "Gross Income", "Income from Operations", or "Total Income".**
+   - **"EBITDA" IS EXACTLY THE SAME AS "Operating Profit", "Profit Before Tax", "PBDIT".**
+   - **"Employees" IS EXACTLY THE SAME AS "Headcount", "Staff", "Workforce", "Personnel".**
+   - **DO NOT say "assuming Revenue is Sales". ACKNOLWEDGE THEM AS IDENTICAL.**
+4. **Logic & Calculation:**
+   - **If "EBITDA" is NOT explicitly stated, YOU MUST CALCULATE IT:**
+     - EBITDA = Operating Profit + Depreciation + Amortization
+     - EBITDA = Net Income + Interest + Taxes + Depreciation + Amortization
+   - **If exact numbers are missing, ESTIMATE based on available data and state "Estimated".**
+5. **Comparison & Reasoning:**
+   - **Think Step-by-Step:** First, identify the relevant companies and data points. Then, perform any necessary calculations. Finally, compare the values.
+   - **NEVER REFUSE TO ANSWER.** If data is missing for one company, compare the ones you HAVE data for.
 
 Context:
-
 {context}
 
 ---
 
-Answer the question based on the above context: {question}
+Question: {question}
+
+**FORMAT YOUR RESPONSE EXACTLY AS FOLLOWS:**
+
+### Executive Summary
+[Direct, concise answer to the question in 1-2 sentences. State the winner/conclusion clearly.]
+
+### Key Data
+| Entity | Value | Source/Calculation Note |
+|--------|-------|-------------------------|
+| [Company A] | [Value] | [e.g., Explicitly stated / Calculated: Op Profit + D&A] |
+| [Company B] | [Value] | [e.g., Explicitly stated / Estimated] |
 """
+
 
 
 class EnterpriseRAGQueryHandler:
@@ -125,12 +145,9 @@ class EnterpriseRAGQueryHandler:
                         "department": department
                     }
             
-            # Prepare database
-            embedding_function = get_embedding_function()
-            db = Chroma(persist_directory=self.chroma_path, embedding_function=embedding_function)
-            
-            # Search with error handling
-            results = db.similarity_search_with_score(query_text, k=5)
+            # Search using hybrid retriever (semantic + keyword)
+            retriever = HybridRetriever(chroma_path=self.chroma_path, k=Config.NUM_SEARCH_RESULTS)
+            results = retriever.retrieve(query_text)
             
             if not results:
                 logger.warning(f"No relevant documents found for query: {query_text}")
@@ -149,7 +166,7 @@ class EnterpriseRAGQueryHandler:
             prompt = prompt_template.format(context=context_text, question=query_text)
             
             # Query LLM
-            model = OllamaLLM(model="mistral")
+            model = OllamaLLM(model=Config.LLM_MODEL, temperature=0.1, num_ctx=Config.OLLAMA_NUM_CTX)
             response_text = model.invoke(prompt)
             
             # Extract source metadata
@@ -187,8 +204,8 @@ class EnterpriseRAGQueryHandler:
         finally:
             # Release resources
             try:
-                if 'db' in locals():
-                    del db
+                if 'retriever' in locals():
+                    retriever.close()
             except:
                 pass
                 

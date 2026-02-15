@@ -1,0 +1,23 @@
+{
+    "confidence": 0.9360272499738704,
+    "query_id": "Q-20260213232330-37ce51df",
+    "response": " Based on the provided context, we cannot find explicit sales figures for any of the companies mentioned. However, if we assume that \"Revenue\" is synonymous with \"Sales\", we can calculate it for each company by using their total income from operations (Turnover).\n\n1. Reliance Industries Limited:\n   - Total Income from Operations (Turnover) can be calculated as EBITDA + Depreciation + Net Interest Expense. Since the context does not provide an explicit depreciation or net interest expense figure, we cannot calculate the exact turnover. However, it is possible to find a range for their turnover if we assume the depreciation and net interest expense to be within certain reasonable bounds.\n\n2. TCS:\n   - Consolidated revenues of TCS are provided explicitly as US $30 billion in the fiscal year ended March 31, 2025 (Source: annual-report-2024-2025.pdf, page 6).\n\n3. Infosys:\n   - Unfortunately, there is no explicit sales figure available for Infosys in the provided context.\n\nSince we only have a precise sales figure for TCS, it is reasonable to conclude that TCS has the highest Sales compared to Reliance Industries Limited and Infosys (assuming \"Revenue\" = \"Sales\"). However, this conclusion is based on an assumption since the exact turnover of Reliance Industries Limited could not be calculated due to a lack of necessary information.",
+    "sources": [
+        "data\\infosys-ar-25.pdf:81:0",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:5:3",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:9:2",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:3:2",
+        "data\\annual-report-2024-2025.pdf:73:1",
+        "data\\infosys-ar-25.pdf:16:0",
+        "data\\infosys-ar-25.pdf:168:0",
+        "data\\annual-report-2024-2025.pdf:5:1",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:23:5",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:40:0",
+        "data\\annual-report-2024-2025.pdf:31:1",
+        "data\\annual-report-2024-2025.pdf:13:3",
+        "data\\annual-report-2024-2025.pdf:133:0",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:23:3",
+        "data\\infosys-ar-25.pdf:132:1"
+    ],
+    "timestamp": "2026-02-13T23:23:30.767440"
+}

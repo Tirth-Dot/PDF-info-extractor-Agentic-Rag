@@ -1,0 +1,23 @@
+{
+    "confidence": 0.9629578963495498,
+    "query_id": "Q-20260213231216-225e7617",
+    "response": " Based on the provided financial statements, it is not possible to directly calculate the EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) for any of the companies mentioned. However, I can help you calculate it if we have additional information such as interest expenses, tax expenses, depreciation, and amortization costs.\n\nFor example, if we know that a company's net income (profit before taxes), interest expense, tax expense, depreciation, and amortization costs are:\n- Net Income: 35,441 crore (From the provided financial statements)\n- Interest Expense: X crore (assuming known value)\n- Tax Expense: Y crore (assuming known value)\n- Depreciation and Amortization: Z crore (assuming known value)\n\nThen we can calculate EBITDA as follows:\nEBITDA = Net Income + Interest Expense + Tax Expense - Depreciation - Amortization\n\nLet's say X=500 crore, Y=1000 crore, and Z=1000 crore, then:\nEBITDA = 35,441 + 500 + 1000 - 1000 - 1000 = 46,941 crore.\n\nSo, for this hypothetical company:\n- EBITDA: 46,941 crore (Calculated)",
+    "sources": [
+        "data\\infosys-ar-25.pdf:285:4",
+        "data\\infosys-ar-25.pdf:290:1",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:142:4",
+        "data\\infosys-ar-25.pdf:335:2",
+        "data\\infosys-ar-25.pdf:50:0",
+        "data\\infosys-ar-25.pdf:236:3",
+        "data\\annual-report-2024-2025.pdf:275:1",
+        "data\\annual-report-2024-2025.pdf:314:1",
+        "data\\infosys-ar-25.pdf:108:1",
+        "data\\infosys-ar-25.pdf:284:1",
+        "data\\RIL-Integrated-Annual-Report-2024-25.pdf:50:2",
+        "data\\infosys-ar-25.pdf:237:0",
+        "data\\annual-report-2024-2025.pdf:318:2",
+        "data\\annual-report-2024-2025.pdf:185:4",
+        "data\\infosys-ar-25.pdf:316:3"
+    ],
+    "timestamp": "2026-02-13T23:12:16.338524"
+}
